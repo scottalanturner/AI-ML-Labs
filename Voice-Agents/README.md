@@ -23,10 +23,22 @@ Create an interactive voice agent that can answer questions, guide conversations
 ### Getting Started
 1. **Create Your Account**:
    - Go to [ElevenLabs.io](https://elevenlabs.io) and sign up for a free account
-   - Navigate to the Voice Agent or Conversational AI section in the dashboard
-   - Look for options to create a new agent
 
-2. **Create Your Agent**:
+2. **Switch to ElevenAgents** (the interface changed in late 2026):
+   - After you log in, ElevenLabs opens the **ElevenCreative** dashboard by default (speech, music, dubbing, and so on). Agents are **not** in this dashboard, so you won't find them in the left menu.
+   - In the **bottom-left corner**, click **Switch** next to "ElevenCreative".
+   - Choose **ElevenAgents** ("Deploy and monitor conversational agents") from the menu that pops up.
+
+   ![Click Switch in the bottom-left corner and choose ElevenAgents](elevenlabs-switch-to-agents.png)
+
+   - You'll land on the **Agents** page. Click **+ New agent** in the top right to start building.
+
+   ![The Agents page with the New agent button](elevenlabs-agents-page.png)
+
+   - **Shortcut**: you can also go straight to the Agents page at [elevenlabs.io/app/agents/agents](https://elevenlabs.io/app/agents/agents).
+
+3. **Create Your Agent**:
+   - Click **+ New agent**, or **Browse templates** to start from an example
    - Start with a blank template or basic template
    - Give your agent a name and purpose (e.g., "Campus Info Assistant" or "Product Support Bot")
    - Set an initial greeting message that introduces your agent
@@ -41,7 +53,7 @@ Your agent needs information to answer questions. You'll add 3-4 knowledge sourc
 - Examples: FAQ pages, product documentation, event information, service descriptions, policy pages
 
 **How to add knowledge:**
-- Look for a "Knowledge Base" or "Add Content" section in your agent settings
+- Look for a "Knowledge Base" or "Add Content" section in your agent settings (in the ElevenAgents workspace, **Knowledge Base** also has its own item in the left menu)
 - You can typically add:
   - **URLs/links** - Paste website URLs (the agent will read the content)
   - **Text/articles** - Copy and paste text content directly
