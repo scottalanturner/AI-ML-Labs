@@ -102,4 +102,4 @@ AI-ML-Prompt-Engineering-Lab/
 
 ## Grading
 
-Rubric is available in the assignment (Blackboard or Canvas)
+Rubric is available in the assignment
