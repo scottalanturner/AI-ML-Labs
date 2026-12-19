@@ -61,7 +61,8 @@ Review # | Sentiment Score | Magnitude | Main Complaint
 4. Look at the generated visualizations:
    - **Cirrus** (word cloud) - Take a screenshot of this (PNG or JPG format)
    - **Summary** - Note the most frequent words
-   - **Trends** - See which words appear together
+   - **Trends** - See how often key words appear across your reviews
+   - **Collocates** - See which words appear together
 5. In your document, list:
    - Top 5 most frequent meaningful words (ignore common words like "the," "was," "is," "a," "an," "and," "or," "but," "it," "this," "that," "they," "we," "you")
    - What patterns do you see?
