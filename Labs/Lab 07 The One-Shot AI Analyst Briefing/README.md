@@ -90,16 +90,16 @@ Prepare your deliverables and reflect on the process. This is the final step.
 
 ### Submission Requirements
 
-For your Canvas assignment, you will submit two things:
+You will submit two things:
 
 1. **The Final Briefing Script:** Copy the complete podcast script from your saved note.
 2. **The 5-Term Glossary:** Copy the glossary you generated.
 
-_(You can paste both of these directly into the Canvas text box or into a single Word/.pdf document to upload.)_
+_(You can paste both of these directly into the submission text box or into a single Word/.pdf document to upload.)_
 
 ### Reflection Questions
 
-After submitting your script and glossary, answer the following reflection questions in the Canvas assignment.
+After submitting your script and glossary, answer the following reflection questions.
 
 1. Your manager loves the script but asks, "How do I know this is accurate?" What NotebookLM feature would you use to show them exactly where the information came from in the original sources?
 
