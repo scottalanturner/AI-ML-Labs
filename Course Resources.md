@@ -31,7 +31,6 @@ Through Artificial Intelligence.](https://www.omdena.com/projects)
 
 
 ## Prompt Engineering Guides / Examples
-- [OpenAI](https://platform.openai.com/docs/examples)
 - [Anthropic](https://docs.anthropic.com/en/prompt-library/library)
 - [Google](https://console.cloud.google.com/vertex-ai/studio/prompt-gallery?project=ai-ml-deployment-lab)
 - [Planning red teaming for large language models (LLMs) and their applications - Microsoft](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/red-teaming)
