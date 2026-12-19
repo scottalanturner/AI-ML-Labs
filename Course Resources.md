@@ -44,7 +44,6 @@ Through Artificial Intelligence.](https://www.omdena.com/projects)
 
 ## Websites/Articles
 - [Prompt Engineering Guide (Google)](https://www.kaggle.com/whitepaper-prompt-engineering)
-- [Prompt Library (Anthropic)](https://docs.anthropic.com/en/prompt-library/library)
 - [Responsible AI Toolkit by Microsoft](https://www.microsoft.com/en-us/ai/responsible-ai-resources)
 - ["AI Ethics Guidelines Global Inventory" by Algorithm Watch](https://algorithmwatch.org/en/ai-ethics-guidelines-global-inventory/)
 - ["State of AI Report 2024"](https://www.stateof.ai/) - Annual industry overview of current developments and trends in accessible format
