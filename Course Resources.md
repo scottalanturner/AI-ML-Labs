@@ -38,7 +38,7 @@ Through Artificial Intelligence.](https://www.omdena.com/projects)
 ## Research Papers
 - [Understanding data from a responsible AI perspective](https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/1803.09010.pdf)
 - [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (June 2024)](https://arxiv.org/abs/2406.06608)
-- [A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications (February 2024)](https://arxiv.org/abs/2406.06608)
+- [A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications (February 2024)](https://arxiv.org/abs/2402.07927)
 - [The Impact of Input Length on the Reasoning Performance of Large Language Models](https://ar5iv.labs.arxiv.org/html/2402.14848v1)
 - [Language Models are Few-Shot Learners](https://arxiv.org/pdf/2005.14165)
 
