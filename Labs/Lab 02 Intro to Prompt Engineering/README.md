@@ -88,11 +88,11 @@ Try it yourself with a concept from your chosen industry. Notice how assigning t
 
 **Story from the field:** A Richmond marketing firm increased their content quality by 40% simply by starting every prompt with "You are our senior creative director who has won multiple industry awards..."
 
-## Part 2: Techniques That Transform (20 minutes)
+## Part 2: Techniques That Transform (15 minutes)
 
 ### Moving from Basic to Brilliant
 
-#### Exercise 2.1: Chain-of-Thought (CoT) Magic (7 minutes)
+#### Exercise 2.1: Chain-of-Thought (CoT) Magic (5 minutes)
 
 Chain-of-Thought prompting is like asking someone to "show their work" in math class. It produces better results because the AI thinks through the problem step-by-step.
 
@@ -114,7 +114,7 @@ Chain-of-Thought prompting is like asking someone to "show their work" in math c
 
 **Real-world application:** A local startup used CoT prompting to plan their product launch and discovered three risk factors they hadn't considered. The step-by-step thinking revealed gaps in their original plan.
 
-#### Exercise 2.2: Few-Shot Learning for Consistency (7 minutes)
+#### Exercise 2.2: Few-Shot Learning for Consistency (5 minutes)
 
 **Task:** Create social media posts for your industry
 
@@ -130,7 +130,7 @@ Chain-of-Thought prompting is like asking someone to "show their work" in math c
 
 **Pro tip:** Few-shot prompting is perfect for maintaining brand voice across different content creators. Many companies now include 2-3 examples in their prompt templates.
 
-#### Exercise 2.3: The Format Formula (6 minutes)
+#### Exercise 2.3: The Format Formula (5 minutes)
 
 Clear format instructions keep responses focused and easier to use. (They don't stop the AI from making things up, so still check facts.)
 
