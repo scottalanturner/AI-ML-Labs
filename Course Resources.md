@@ -82,9 +82,9 @@ Through Artificial Intelligence.](https://www.omdena.com/projects)
   - Duration: 17 minutes  
   - Why it's valuable: Makes complex image generation concepts accessible
 
-- **["A New Way to Look at Networking" by Andrej Karpathy](https://www.youtube.com/watch?v=VMj-3S1tku0)**  
+- **["The spelled-out intro to neural networks and backpropagation: building micrograd" by Andrej Karpathy](https://www.youtube.com/watch?v=VMj-3S1tku0)**  
   - Neural networks explained clearly  
-  - Duration: 60 minutes  
+  - Duration: 2 hours 25 minutes  
   - Why it's valuable: Foundational concepts by a leading AI researcher
 
 - **["Natural Language Processing In 5 Minutes" by Simplilearn](https://www.youtube.com/watch?v=CMrHM8a3hqw)**
