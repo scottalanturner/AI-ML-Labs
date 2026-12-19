@@ -8,7 +8,7 @@
 
 Select ONE of these free AI platforms to use for today's lab:
 
-- ChatGPT (chat.openai.com) - No account needed for basic access
+- ChatGPT (chatgpt.com) - No account needed for basic access
 - Claude (claude.ai) - Free tier with email signup
 - Google Gemini (gemini.google.com) - Free with Google account
 - Microsoft Copilot (copilot.microsoft.com) - Free with Microsoft account
@@ -132,7 +132,7 @@ Chain-of-Thought prompting is like asking someone to "show their work" in math c
 
 #### Exercise 2.3: The Format Formula (6 minutes)
 
-Clear format instructions prevent AI hallucination and ensure usable outputs.
+Clear format instructions keep responses focused and easier to use. (They don't stop the AI from making things up, so still check facts.)
 
 **Try this comparison:**
 
