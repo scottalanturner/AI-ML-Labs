@@ -77,9 +77,9 @@ Through Artificial Intelligence.](https://www.omdena.com/projects)
   - Duration: 19 minutes  
   - Why it's valuable: Excellent visualizations of core concepts
 
-- **["The Illustrated Stable Diffusion" by Amplify Creative](https://www.youtube.com/watch?v=1CIpzeNxIhU)**  
+- **["How AI Image Generators Work (Stable Diffusion / Dall-E)" by Computerphile](https://www.youtube.com/watch?v=1CIpzeNxIhU)**  
   - Visual explanation of diffusion models  
-  - Duration: 9 minutes  
+  - Duration: 17 minutes  
   - Why it's valuable: Makes complex image generation concepts accessible
 
 - **["A New Way to Look at Networking" by Andrej Karpathy](https://www.youtube.com/watch?v=VMj-3S1tku0)**  
