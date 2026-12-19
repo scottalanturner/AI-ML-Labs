@@ -1,4 +1,4 @@
-# Lab 08: AI Automations – Building Your First Workflow in Make.com or n8n
+# Lab 09: AI Automations – Building Your First Workflow in Make.com or n8n
 
 ## Tools (All Free)
 
@@ -26,7 +26,7 @@ By the end of this lab, you will be able to:
 
 ## Part 1: Setup
 
-1. Create a free account on Make.com or n8n.io (or use the n8n Cloud trial).
+1. Create a free account on Make.com, or start an n8n Cloud free trial at n8n.io (n8n has no permanent free cloud plan).
 2. Explore the dashboard: identify where to create Scenarios (Make) or Workflows (n8n).
 3. Review the core automation flow:
    - **Trigger:** What starts the workflow (e.g., new row added, new email received).
