@@ -13,7 +13,7 @@ The exam material covers **Modules 6 through 12**.
 
 ### Lab Work This Week
 - **Status**: This is for your own studying - **you do not need to submit this work**
-- **Purpose**: Use the content from the modules within Canvas to create:
+- **Purpose**: Use the content from the course modules to create:
   1. Your own study guide
   2. Your own quiz questions to practice from
 
