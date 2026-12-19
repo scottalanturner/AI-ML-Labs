@@ -48,7 +48,6 @@ Through Artificial Intelligence.](https://www.omdena.com/projects)
 - [Responsible AI Toolkit by Microsoft](https://www.microsoft.com/en-us/ai/responsible-ai-resources)
 - ["AI Ethics Guidelines Global Inventory" by Algorithm Watch](https://algorithmwatch.org/en/ai-ethics-guidelines-global-inventory/)
 - ["State of AI Report 2024"](https://www.stateof.ai/) - Annual industry overview of current developments and trends in accessible format
-- ["Visual Introduction to Machine Learning (Part 1)"](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) - Visual Introduction to Machine Learning (Part 1)
 - ["Visual Introduction to Machine Learning (Part 2)"](http://www.r2d3.us/visual-intro-to-machine-learning-part-2/) - Visual Introduction to Machine Learning (Part 2) - Model Tuning
 
 
