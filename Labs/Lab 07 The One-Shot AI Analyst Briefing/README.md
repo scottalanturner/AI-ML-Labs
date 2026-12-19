@@ -73,14 +73,14 @@ Now that your sources are loaded, you will use a single, detailed prompt to gene
    - Press Enter and watch NotebookLM generate the script.
 
 3. **Save and Add Value**
-   - Once the script is generated, click the **Pin** icon to save it to your Noteboard.
+   - Once the script is generated, click **Save to note** under the response to save it to your notes (older versions show a Pin icon).
    - Now, use one more follow-up prompt to create a helpful glossary for your manager. Paste the following into the chat:
 
    ```
    This is great. Now, create a list of 5 key terms or concepts from the script and provide a simple, one-sentence definition for each.
    ```
 
-   - Pin the resulting glossary to your Noteboard as well.
+   - Save the resulting glossary to a note as well.
 
 ---
 
@@ -92,7 +92,7 @@ Prepare your deliverables and reflect on the process. This is the final step.
 
 For your Canvas assignment, you will submit two things:
 
-1. **The Final Briefing Script:** Copy the complete podcast script from your Noteboard.
+1. **The Final Briefing Script:** Copy the complete podcast script from your saved note.
 2. **The 5-Term Glossary:** Copy the glossary you generated.
 
 _(You can paste both of these directly into the Canvas text box or into a single Word/.pdf document to upload.)_
