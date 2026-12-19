@@ -73,7 +73,6 @@ Through Artificial Intelligence.](https://www.omdena.com/projects)
 - ["But what is a neural network?"](https://www.youtube.com/watch?v=aircAruvnKk)
 
 - ["What is AI" (5 min)](https://www.youtube.com/watch?v=2ePf9rue1Ao)
-- ["How GPT models work" by Computerphile](https://www.youtube.com/watch?v=VSFLOx98xyA) - 14 minutes - Technical concepts explained accessibly
 - ["Generative AI Explained" by Google DeepMind](https://www.youtube.com/watch?v=hfIUstzHs9A) - 9 minutes - Concise introduction from leading research lab
 - ["Machine Learning: Crash Course Computer Science"](https://www.youtube.com/watch?v=z-EtmaFJieY) - 12 minutes
 - ["Machine Learning: Living in the Age of AI"](https://www.youtube.com/watch?v=ZJixNvx9BAc) - Industry applications and impact (50 minutes)
