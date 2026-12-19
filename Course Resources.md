@@ -101,16 +101,6 @@ Through Artificial Intelligence.](https://www.omdena.com/projects)
 
 ## Case Studies
 
-### Discover
-- [Reducing Risk with Generative AI](https://technology.discover.com/posts/reduce-risk-generative-ai)
-  - Automated various processes, reducing cloud spend by $10,000 monthly
-  - Cut processing times significantly, directly lowering operational costs
-  - Feature embedding reduced time-to-market from 7 hours to 4 minutes
-  - Parallel model training for 30 million records decreased processing time from 6 days to 3 days
-  - Increased dataset coverage from 20% to 100%
-  - Reduced sentiment analysis time from 2 hours to 30 minutes on a 57,000 record dataset
-  - Reduced cloud spend from $12K to $2K per month (CPU to GPU)
-
 ### Other Case Studies
 - [Reducing driver distraction in moving companies](https://www.businessinsider.com/texas-based-moving-company-uses-ai-to-boost-safety-efficiency-2025-2)
 - [Tax notice review](https://apnews.com/article/small-business-artificial-intelligence-productivity-f6fa7b2a1ce0a9f2e5b8b48670b3098a)
