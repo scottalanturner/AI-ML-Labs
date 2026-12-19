@@ -8,9 +8,9 @@ This exercise introduces you to multimodal AI capabilities through hands-on crea
 
 ## Required Tools (All Free)
 
-- Claude.ai (https://claude.ai) or ChatGPT (https://chat.openai.com)
-- Microsoft Copilot (https://copilot.microsoft.com) or Playground AI (https://playground.com)
-- Suno.ai (https://suno.ai) - 3 free songs daily
+- Claude.ai (https://claude.ai) or ChatGPT (https://chatgpt.com)
+- Microsoft Copilot (https://copilot.microsoft.com) or Playground (https://playground.com)
+- Suno (https://suno.com) - 50 free credits daily (about 10 songs)
 - Ideogram.ai (https://ideogram.ai) or Leonardo.ai (https://leonardo.ai)
 - Canva (https://canva.com) - free account
 - Your smartphone/computer camera
@@ -37,7 +37,7 @@ This exercise introduces you to multimodal AI capabilities through hands-on crea
 2. Ask: "Describe this image in detail as if explaining it to someone who can't see it"
 3. Copy that description to a new chat (without the image)
 4. Ask: "Based on this description, write a more artistic, evocative description suitable for image generation"
-5. Take that artistic description to Copilot/Playground AI
+5. Take that artistic description to Copilot/Playground
 6. Generate 3 variations of the image
 7. Document what changed between reality and AI interpretation
 
@@ -57,7 +57,7 @@ Quick-write responses to:
 - What got completely lost or transformed?
 - How did the "mood" change through the translations?
 
-**Real-World Connection:** This mirrors how Netflix uses AI to generate different thumbnail images for the same show based on viewer preferences - the AI emphasizes different visual elements to tell different stories.
+**Real-World Connection:** This mirrors how Netflix uses machine learning to pick different thumbnail images for the same show based on viewer preferences - each thumbnail emphasizes different visual elements to tell different stories.
 
 ## Part 2: The "Spotify Wrapped" Personal Poster Project (30 minutes)
 
@@ -74,9 +74,9 @@ Quick-write responses to:
 1. In Claude/ChatGPT, write: "I want to create an album about my week. Here's what happened: [describe 2-3 memorable moments from your week]"
 2. Ask it to: "Turn this into a creative album title and 4 song titles that tell this story"
 3. Pick your favorite song title
-4. Go to Suno.ai and generate a 30-second instrumental track (no lyrics needed)
+4. Go to Suno and generate a 30-second instrumental track (no lyrics needed)
    - Use descriptive prompts like "upbeat morning coffee shop jazz" or "late night study lo-fi"
-5. Download the audio (you'll submit the link, not use it in the poster)
+5. Copy your track's share link (you'll submit the link, not use it in the poster; free accounts have limited downloads)
 
 #### Step 2: Design Your Album Cover (10 minutes)
 
@@ -125,7 +125,7 @@ Submit ONE document containing:
 ### 2. Part 2 Output:
 
 - Your finished Canva "album poster" exported as an image
-- The Suno.ai link to your generated track
+- The Suno link to your generated track
 
 ### 3. Reflection (200 words): Answer these questions:
 
