@@ -1,5 +1,10 @@
 # AI Resources Collection
 
+## Start Here
+New to AI? Begin with these.
+
+- [AI Fluency for Students](https://www.coursera.org/learn/ai-fluency-for-students) - Free course from Anthropic, about 3 hours
+
 ## People to Follow
 
 ### YouTube
