@@ -107,7 +107,7 @@
 - [Planning red teaming for large language models (LLMs) and their applications - Microsoft](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/red-teaming)
 - [Responsible AI Toolkit by Microsoft](https://www.microsoft.com/en-us/ai/tools-practices)
 - [2026 AI Index Report (Stanford HAI)](https://hai.stanford.edu/ai-index/2026-ai-index-report) - Data on AI research, the economy, education, policy, and responsible AI
-- ["State of AI Report 2024"](https://www.stateof.ai/) - Annual industry overview of current developments and trends in accessible format
+- [State of AI Report 2026](https://www.stateof.ai/) - Annual industry overview of current developments and trends in accessible format
 
 ### Research Papers
 - [Understanding data from a responsible AI perspective](https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/1803.09010.pdf)
