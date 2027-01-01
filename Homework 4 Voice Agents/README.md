@@ -1,5 +1,6 @@
-# Building Your Voice Agent - Conversational AI in Action
-## Individual Activity
+# Homework 4: Voice Agents
+## Building Your Voice Agent - Conversational AI in Action
+**Individual Activity**
 
 ### Overview
 Create an interactive voice agent that can answer questions, guide conversations, and provide information using ElevenLabs.io's free voice agent platform. You'll build a knowledge base, design conversation flows, and test your agent - all without writing code.
@@ -123,22 +124,87 @@ Think of branches as different conversation flows. For example:
 
 ## Deliverable
 
-1. **Screenshot of Agent Workflow**: Submit a screenshot of your agent's workflow that shows your conversation branches/flow design. The screenshot should clearly show at least 3 distinct conversation branches in your agent's workflow interface.
+Submit one link: the `hw4-voice-agents` folder in your `ai-ml-homework` repository. Don't create a new repository. If you don't have `ai-ml-homework` yet, complete [Day 1: Set Up GitHub](../GitHub-Setup/README.md) first.
 
-2. **GitHub Repository Submission**:
-   - Create a new project folder in your GitHub repository called `voice-agents`
-   - Add a `README.md` file to this folder that includes:
-     - A screenshot of your agent (from the ElevenLabs interface showing your agent)
-     - Your answers to all three reflection questions listed below
-   - The README should be well-formatted and clearly present your work and reflections
+### 1. Take two screenshots
 
----
+- **Agent workflow**, saved as `workflow.png`: shows your conversation branches/flow design. The screenshot should clearly show at least 3 distinct conversation branches in your agent's workflow interface.
+- **Your agent**, saved as `agent.png`: shows your agent in the ElevenLabs interface.
+
+### 2. Create your homework folder
+
+1. In `ai-ml-homework`, create a folder named `hw4-voice-agents` with a `README.md` inside it. Follow the steps in [For every homework after this](../GitHub-Setup/README.md#for-every-homework-after-this).
+2. Open the `hw4-voice-agents` folder and upload `workflow.png` and `agent.png`.
+
+Your folder should look like this:
+
+```text
+ai-ml-homework/
+└── hw4-voice-agents/
+    ├── README.md
+    ├── workflow.png
+    └── agent.png
+```
+
+### 3. Fill in your README
+
+Copy the starter below into your `README.md` and replace the placeholder text. Write each answer below its question. See the [example submission](../GitHub-Setup/example-submission/) for a finished README.
+
+```markdown
+# Homework 4: [Your Agent's Name]
+
+**GitHub username:** your-username  
+**Course:** your course name  
+**Date:** today's date
+
+## What I did
+
+Write one or two sentences about your agent and what it helps people do.
+
+## Files in this folder
+
+- `workflow.png`: my agent's workflow with its conversation branches
+- `agent.png`: my agent in ElevenLabs
+
+## Results
+
+### My agent
+
+![My agent in ElevenLabs](agent.png)
+
+### My workflow
+
+![My agent's workflow](workflow.png)
+
+## Reflection
+
+### 1. Branch Design Challenge
+
+What was the most challenging part of designing the conversation branches? Did you discover anything about how voice agents handle different conversation paths?
+
+### 2. Knowledge Base Impact
+
+How did the knowledge base content you added affect the agent's responses? Did certain types of content work better than others?
+
+### 3. Real-World Application
+
+What real-world application could this voice agent have? Think about a specific industry, business, or use case where this type of agent would be valuable.
+```
+
+### 4. Check and submit
+
+1. Go through the [submission checklist](../GitHub-Setup/README.md#submission-checklist).
+2. Submit the link to your `hw4-voice-agents` folder by the due date. It should look like this:
+
+   ```text
+   https://github.com/your-username/ai-ml-homework/tree/main/hw4-voice-agents
+   ```
 
 ---
 
 ## Reflection Questions
 
-Consider these questions as you work through the lab:
+Consider these questions as you work through the lab. Answer them in your README:
 
 1. **Branch Design Challenge**: What was the most challenging part of designing the conversation branches? Did you discover anything about how voice agents handle different conversation paths?
 
