@@ -16,6 +16,7 @@ Some of these creators also sell courses or communities. The free material is en
 
 ### Use AI at Work
 - [Ruben Hassid](https://ruben.substack.com/) - "How to AI" newsletter with prompting and Claude how-tos
+- [Allie K. Miller](https://www.aiwithallie.com/) - AI tactics for business, agents, and leadership
 
 ### X
 - [OpenAI](https://x.com/OpenAI)
