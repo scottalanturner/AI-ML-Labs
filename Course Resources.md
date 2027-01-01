@@ -40,7 +40,7 @@
 - ["Machine Learning: Crash Course Computer Science"](https://www.youtube.com/watch?v=z-EtmaFJieY) - 12 minutes
 - ["Machine Learning: Living in the Age of AI"](https://www.youtube.com/watch?v=ZJixNvx9BAc) - Industry applications and impact (50 minutes)
 
-- **["But what is a neural network?" by 3Blue1Brown"](https://www.youtube.com/watch?v=aircAruvnKk)**  
+- **["But what is a neural network?" by 3Blue1Brown](https://www.youtube.com/watch?v=aircAruvnKk)**  
   - Visual explanation of neural networks  
   - Duration: 19 minutes  
   - Why it's valuable: Excellent visualizations of core concepts
