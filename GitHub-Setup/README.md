@@ -144,14 +144,17 @@ GitHub has no "new folder" button. You make a folder by typing its name and a sl
 
 ## Step 6: Show the image in your README
 
-1. Open `README.md` in your folder and click the **pencil** icon.
+1. In your `hw0-hello-github` folder, click the **pencil** icon on the README.
 2. Under **Results**, replace the placeholder line with:
 
    ```markdown
    ![My repository page](screenshot.png)
    ```
 
-   The name in parentheses must match your file name exactly, including capital letters.
+   The name in parentheses must match your file name exactly, including capital letters. Keep a blank line above and below it.
+
+   ![The image line under the Results heading, circled](images/step6-image-line.png)
+
 3. Commit directly to `main`.
 
 **You should see:** your screenshot on the page, not a broken image icon.
@@ -168,6 +171,10 @@ GitHub has no "new folder" button. You make a folder by typing its name and a sl
 3. Open a private or incognito window and paste the address. This shows you what your instructor will see.
 
 **You should see:** your folder and your finished README, without signing in. If you see a 404 page, go to [If something goes wrong](#if-something-goes-wrong).
+
+A finished folder looks like this. In a private window, the top of the page shows a **Sign in** button instead of a profile picture.
+
+![A finished Homework 0 folder with README.md, screenshot.png and the image showing under Results](images/step7-folder.png)
 
 ## Step 8: Submit it
 
