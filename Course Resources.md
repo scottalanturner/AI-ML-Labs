@@ -93,9 +93,8 @@ Some of these creators also sell courses or communities. The free material is en
   - Why it's valuable: Makes technical concepts accessible through visualizations
 
 ## Prompting Guides
-- [Anthropic](https://docs.anthropic.com/en/prompt-library/library)
-- [Google](https://console.cloud.google.com/vertex-ai/studio/prompt-gallery?project=ai-ml-deployment-lab)
-- [Prompt Engineering Guide (Google)](https://www.kaggle.com/whitepaper-prompt-engineering)
+- [Claude Prompting Best Practices (Anthropic)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) - Reference for prompting current Claude models
+- [Prompt Engineering whitepaper (Google, on Kaggle)](https://www.kaggle.com/whitepaper-prompt-engineering) - Prompting techniques in depth (Lab 02)
 
 ## Case Studies
 ### Other Case Studies
