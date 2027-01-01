@@ -26,7 +26,7 @@ Some of these creators also sell courses or communities. The free material is en
 - [Cassie Kozyrkov](https://decision.substack.com/) - Decision-making and the limits of AI (also [on X](https://x.com/decisionleader))
 - [AI Explained](https://www.youtube.com/@aiexplained-official) - Research-based analysis of new models
 
-### X
+### Companies and Labs on X
 - [OpenAI](https://x.com/OpenAI)
 - [Hugging Face](https://x.com/huggingface)
 - [Grok](https://x.com/grok)
