@@ -96,7 +96,7 @@
 - Personalization through machine learning
 - Highlights: Collaborative filtering, content-based recommendations
 - Discussion points:
-  - Business impact ($1B value according to Netflix)
+  - Business impact (Netflix estimated savings of more than $1B per year)
   - Data privacy considerations
   - Filter bubbles and their effects
 
