@@ -67,7 +67,7 @@
 
 - **[Neural Network Playground](https://playground.tensorflow.org/)**  
   - TensorFlow's interactive visualization  
-  - Purpose: Show how neural networks transform inputs through layers
+  - Purpose: Show how neural networks transform inputs through layers (Lab 10)
 
 - **["The Illustrated Transformer" by Jay Alammar](https://jalammar.github.io/illustrated-transformer/)**  
   - Visual explanation of transformer architecture  
