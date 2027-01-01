@@ -24,7 +24,7 @@
 - [The Rundown](https://www.therundown.ai/)
 - [Neuron](https://theneuron.ai)
 - [Superhuman](https://www.superhuman.ai/)
-- [AI Deep Learning](https://deeplearning.ai)
+- [The Batch](https://www.deeplearning.ai/the-batch) - Weekly AI news and analysis from DeepLearning.AI
 
 ### Podcasts
 - [Exploring Large Language Models with ChatGPT](https://twimlai.com/podcast/twimlai/exploring-large-language-models/)
