@@ -38,11 +38,11 @@ Some of these creators also sell courses or communities. The free material is en
 - [AI Explained](https://www.youtube.com/@aiexplained-official) - Research-based analysis of new models
 
 ### Companies and Labs on X
-- [OpenAI](https://x.com/OpenAI)
-- [Hugging Face](https://x.com/huggingface)
-- [Grok](https://x.com/grok)
-- [Cohere Labs](https://x.com/Cohere_Labs)
-- [Anthropic](https://x.com/AnthropicAI)
+- [OpenAI](https://x.com/OpenAI) - Maker of ChatGPT
+- [Anthropic](https://x.com/AnthropicAI) - Maker of Claude
+- [Grok](https://x.com/grok) - The AI assistant built into X
+- [Hugging Face](https://x.com/huggingface) - Hub for open models and demos
+- [Cohere Labs](https://x.com/Cohere_Labs) - Cohere's research lab
 
 ## Newsletters and Podcasts
 
