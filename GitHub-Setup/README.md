@@ -73,27 +73,25 @@ GitHub has no "new folder" button. You make a folder by typing its name and a sl
    **Course:** your course name  
    **Date:** today's date
 
+   ## About this homework
+
+   Explain what this homework is and what its goal was. Write it for someone who is not in this class.
+
    ## What I did
 
-   Write one or two sentences about what you set up today.
+   1. List the steps you took, in order.
+   2. Say what you made in each one.
+   3. Add as many steps as you need.
 
    ## Files in this folder
 
-   - `screenshot.png`: describe your screenshot
+   - `screenshot.png`: say what it shows
 
    ## Results
 
+   Describe what you ended up with.
+
    Your screenshot will go here in Step 6.
-
-   ## Reflection
-
-   ### 1. What do you hope to learn in this course?
-
-   Write two or three sentences.
-
-   ### 2. Which step today was the most confusing?
-
-   Write one or two sentences.
    ```
 
 4. Your page should look like this. Check the folder name, then click **Commit changes...**.
