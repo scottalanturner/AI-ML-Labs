@@ -75,7 +75,7 @@
   - Why it's valuable: Makes technical concepts accessible through visualizations
 
 ## Prompting Guides
-- [Anthropic](https://docs.anthropic.com/en/prompt-library/library)
+- [Claude Prompting Best Practices (Anthropic)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) - Reference for prompting current Claude models
 - [Google](https://console.cloud.google.com/vertex-ai/studio/prompt-gallery?project=ai-ml-deployment-lab)
 - [Prompt Engineering Guide (Google)](https://www.kaggle.com/whitepaper-prompt-engineering)
 
