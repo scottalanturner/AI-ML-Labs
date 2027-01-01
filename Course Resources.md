@@ -1,5 +1,14 @@
 # AI Resources Collection
 
+## Start Here
+New to AI? Begin with these.
+
+- [AI Fluency for Students](https://www.coursera.org/learn/ai-fluency-for-students) - Free course from Anthropic, about 3 hours
+- [Elements of AI](https://www.elementsofai.com/) - Free course from the University of Helsinki and MinnaLearn. Part 1 needs no programming
+- ["But what is a neural network?"](https://www.youtube.com/watch?v=aircAruvnKk) - 19-minute video from 3Blue1Brown
+- [One Useful Thing](https://www.oneusefulthing.org/) - Ethan Mollick on using AI at work and in school
+- [Hugging Face Spaces](https://huggingface.co/spaces) - Try AI demos in your browser, no coding
+
 ## People to Follow
 
 ### Learn How It Works
