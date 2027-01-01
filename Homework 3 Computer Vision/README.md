@@ -113,9 +113,13 @@ By the end of this lab, you'll not only have a working machine learning model bu
 **Course:** your course name  
 **Date:** today's date
 
+## About this project
+
+Explain what your project does and how it works, for someone who is not in this class. For example, you could start with: "This project uses Google's Teachable Machine to classify common objects found on my desk."
+
 ## What I did
 
-A brief (1-2 sentence) description of your project. For example: "This project uses Google's Teachable Machine to classify common objects found on my desk."
+List the steps you took to collect images, train the model and test it. Include how many images you used for each class.
 
 ## Files in this folder
 
