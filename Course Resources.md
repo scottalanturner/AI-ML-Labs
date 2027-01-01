@@ -117,6 +117,5 @@
 - [Language Models are Few-Shot Learners](https://arxiv.org/pdf/2005.14165)
 
 ## Careers and Real-World Experience
-- [Omdena - Work on projects that tackle Real-world problems
-Through Artificial Intelligence.](https://www.omdena.com/projects)
+- [Omdena](https://www.omdena.com/projects) - Join team projects that apply AI to real-world problems
 - [The many fallacies of 'AI won't take your job, but someone using AI will'](https://platforms.substack.com/p/the-many-fallacies-of-ai-wont-take)
