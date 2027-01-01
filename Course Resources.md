@@ -118,4 +118,4 @@
 
 ## Careers and Real-World Experience
 - [Omdena](https://www.omdena.com/projects) - Join team projects that apply AI to real-world problems
-- [The many fallacies of 'AI won't take your job, but someone using AI will'](https://platforms.substack.com/p/the-many-fallacies-of-ai-wont-take)
+- [The many fallacies of 'AI won't take your job, but someone using AI will'](https://platforms.substack.com/p/the-many-fallacies-of-ai-wont-take) - Sangeet Paul Choudary on why the popular slogan misleads
