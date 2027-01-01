@@ -1,0 +1,11 @@
+email_number,subject,actual_type,landed_in,correct
+1,You won a free cruise,spam,spam,yes
+2,Claim your gift card now,spam,spam,yes
+3,Your account will be closed today,spam,spam,yes
+4,Work from home and earn $900 a day,spam,spam,yes
+5,Quick question about the invoice,spam,inbox,no
+6,Study group on Thursday,normal,inbox,yes
+7,Lunch tomorrow?,normal,inbox,yes
+8,Notes from today's class,normal,inbox,yes
+9,Your library book is due,normal,inbox,yes
+10,Robotics club newsletter,normal,spam,no

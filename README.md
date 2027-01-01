@@ -2,6 +2,11 @@
 
 This repository contains labs, homework assignments, and exam materials for my AI/ML course. It provides hands-on experience with machine learning concepts, MLOps practices, and various AI applications.
 
+## Start Here
+
+- [Day 1: Set Up GitHub](GitHub-Setup/) - Build your homework repository and turn in Homework 0.
+- [Example Submission](GitHub-Setup/example-submission/) - What every GitHub homework should look like when you submit it.
+
 ## Course Resources
 
 - [Course Resources](Course%20Resources.md) - Collection of AI/ML resources, tutorials, case studies, and learning materials.
@@ -27,9 +32,9 @@ This repository contains labs, homework assignments, and exam materials for my A
 
 ## Homework Assignments
 
-- [Prompt Engineering](Prompt-Engineering/)
-- [Logistic Regression](Logistic-Regression/)
+- [Homework 1: Prompt Engineering](Homework%201%20Prompt%20Engineering/)
+- [Homework 2: Logistic Regression](Homework%202%20Logistic%20Regression/)
+- [Homework 3: Computer Vision](Homework%203%20Computer%20Vision/)
+- [Homework 4: Voice Agents](Homework%204%20Voice%20Agents/)
 - [ML Ops Databricks](ML%20Ops%20Databricks/)
-- [Computer Vision](Computer-Vision/)
-- [Voice Agents](Voice-Agents/)
 
