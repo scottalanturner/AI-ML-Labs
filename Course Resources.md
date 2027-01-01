@@ -114,7 +114,7 @@
 - [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (June 2024)](https://arxiv.org/abs/2406.06608)
 - [A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications (February 2024)](https://arxiv.org/abs/2402.07927)
 - [Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models](https://ar5iv.labs.arxiv.org/html/2402.14848v1)
-- [Language Models are Few-Shot Learners](https://arxiv.org/pdf/2005.14165)
+- [Language Models are Few-Shot Learners](https://arxiv.org/pdf/2005.14165) - The GPT-3 paper
 
 ## Careers and Real-World Experience
 - [Omdena - Work on projects that tackle Real-world problems
