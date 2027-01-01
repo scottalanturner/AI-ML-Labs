@@ -28,7 +28,7 @@ This repository contains labs, homework assignments, and exam materials for my A
 ## Homework Assignments
 
 - [Homework 1: Prompt Engineering](Homework%201%20Prompt%20Engineering/)
-- [Logistic Regression](Logistic-Regression/)
+- [Homework 2: Logistic Regression](Homework%202%20Logistic%20Regression/)
 - [Computer Vision](Computer-Vision/)
 - [Voice Agents](Voice-Agents/)
 - [ML Ops Databricks](ML%20Ops%20Databricks/)
