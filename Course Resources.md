@@ -38,7 +38,7 @@
 - ["What is Artificial Intelligence? In 5 minutes" by Dr. Raj Ramesh](https://www.youtube.com/watch?v=2ePf9rue1Ao) - 5 minutes
 - ["What are Generative AI models?" by IBM Technology](https://www.youtube.com/watch?v=hfIUstzHs9A) - 9 minutes - Concise introduction
 - ["Machine Learning & Artificial Intelligence: Crash Course Computer Science #34"](https://www.youtube.com/watch?v=z-EtmaFJieY) - 12 minutes (Lab 04)
-- ["Machine Learning: Living in the Age of AI"](https://www.youtube.com/watch?v=ZJixNvx9BAc) - Industry applications and impact (50 minutes)
+- ["Machine Learning: Living in the Age of AI" by WIRED](https://www.youtube.com/watch?v=ZJixNvx9BAc) - Industry applications and impact (50 minutes)
 
 - **["But what is a neural network?" by 3Blue1Brown](https://www.youtube.com/watch?v=aircAruvnKk)**  
   - Visual explanation of neural networks  
