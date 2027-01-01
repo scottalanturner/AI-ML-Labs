@@ -27,7 +27,6 @@ Some of these creators also sell courses or communities. The free material is en
 - [Cohere Labs](https://x.com/Cohere_Labs)
 - [Decision Leader](https://x.com/decisionleader)
 - [Anthropic](https://x.com/AnthropicAI)
-- [Rowan Cheung](http://x.com/rowancheung)
 
 ## Newsletters and Podcasts
 
