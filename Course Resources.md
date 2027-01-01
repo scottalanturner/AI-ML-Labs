@@ -146,7 +146,7 @@ Some of these creators also sell courses or communities. The free material is en
 - [State of AI Report 2026](https://www.stateof.ai/) - Annual industry overview of current developments and trends in accessible format
 
 ### Research Papers
-- [Datasheets for Datasets](https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/1803.09010.pdf)
+- [Datasheets for Datasets](https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/1803.09010.pdf) - Proposes a standard way to document how a dataset was made and should be used
 - [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (June 2024)](https://arxiv.org/abs/2406.06608)
 - [A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications (February 2024)](https://arxiv.org/abs/2402.07927)
 - [Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models](https://ar5iv.labs.arxiv.org/html/2402.14848v1)
