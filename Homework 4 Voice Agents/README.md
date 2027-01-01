@@ -157,9 +157,13 @@ Copy the starter below into your `README.md` and replace the placeholder text. W
 **Course:** your course name  
 **Date:** today's date
 
+## About this homework
+
+Explain what your agent does, who it is for and what kinds of questions it can answer. Write it for someone who is not in this class.
+
 ## What I did
 
-Write one or two sentences about your agent and what it helps people do.
+List the steps you took to build the agent. Name your knowledge sources and describe each conversation branch.
 
 ## Files in this folder
 
