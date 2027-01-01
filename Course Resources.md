@@ -61,6 +61,9 @@
 - **["MLOps Zoomcamp"](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK)**
   - Full playlist on running machine learning in production (Lab 08)
 
+### Courses
+- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) - Google's introduction to regression, neural networks, and large language models (Labs 04, 06, 10 and Logistic Regression)
+
 ### Interactive Tools
 - **[MLU-Explain](https://mlu-explain.github.io)**  
   - Visual essays from Amazon on regression, decision trees, neural networks, and model evaluation (Labs 04, 06, 10 and Logistic Regression)
