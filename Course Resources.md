@@ -22,7 +22,7 @@
 
 ### Newsletters
 - [The Rundown](https://www.therundown.ai/) - Daily AI news with short how-to guides
-- [Neuron](https://theneuron.ai)
+- [The Neuron](https://theneuron.ai) - Daily AI news, tutorials, and tool reviews
 - [Superhuman](https://www.superhuman.ai/)
 - [The Batch](https://www.deeplearning.ai/the-batch) - Weekly AI news and analysis from DeepLearning.AI
 
