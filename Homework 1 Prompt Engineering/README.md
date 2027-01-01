@@ -1,4 +1,4 @@
-# Prompt Engineering Assignment
+# Homework 1: Prompt Engineering
 
 ## Overview
 In this assignment, you will apply prompt engineering techniques to generate a SWOT (Strengths, Weaknesses, Opportunities, Threats) analysis for a company of your choice within your desired field of work. You will explore job postings on Indeed.com to select a company, use multiple Large Language Models (LLMs) available to you to generate SWOT analyses, and refine your prompts iteratively to improve outcomes, culminating in a final revision that ties your field of study to an interview context. This lab focuses on the process of achieving a high-quality result through experimentation and comparison, resulting in a polished deliverable set.
@@ -24,10 +24,10 @@ By the end of this lab, you will:
   - Free or Pre-Subscribed Services: You may also use Perplexity, Duck.ai, or any paid service you already have a subscription to (e.g., ChatGPT, if you've paid for it personally).
 - Justify your choices briefly (e.g., ease of use, perceived capability, familiarity) in your Google Doc under a "LLM Selection" heading. Note: You will not have access to playgrounds or paid APIs beyond what you already subscribe to or what the university provides.
 
-**Create a GitHub Repository:**
-- Set up a public GitHub repository named AI-ML-Prompt-Engineering-Lab.
-- Initialize it with a README.md file describing the lab purpose and your selected company.
-- Hint: Use prompting to get instructions on how to do this, step-by-step. 
+**Create Your Homework Folder on GitHub:**
+- In your `ai-ml-homework` repository, create a folder named `hw1-prompt-engineering` with a `README.md` inside it. Follow the steps in [For every homework after this](../GitHub-Setup/README.md#for-every-homework-after-this).
+- Use the README starter in Step 6, and fill in the company you selected.
+- Don't create a new repository. If you don't have `ai-ml-homework` yet, complete [Day 1: Set Up GitHub](../GitHub-Setup/README.md) first.
 
 ### Step 3: Initial Prompt Design and Execution
 **Craft an Initial Prompt:**
@@ -67,17 +67,43 @@ By the end of this lab, you will:
 - Choose the best SWOT analysis output (from any iteration and LLM) as your final deliverable. Refine it manually if needed (e.g., correct errors, improve formatting).
 
 ### Step 6: Prepare Deliverables
-**GitHub Repository Setup:**
-- Organize your repo with the following structure:
+**GitHub Folder Setup:**
+- Your homework folder should have this structure when you finish:
 
 ```
-AI-ML-Prompt-Engineering-Lab/
-├── README.md              # Lab overview and company name
-├── Prompt_Revisions.docx  # Google Doc downloaded as .docx
-└── swot_analysis.pdf      # Final SWOT analysis
+ai-ml-homework/
+└── hw1-prompt-engineering/
+    ├── README.md              # Lab overview and company name
+    ├── Prompt_Revisions.docx  # Google Doc downloaded as .docx
+    └── swot_analysis.pdf      # Final SWOT analysis
+```
+
+**README (README.md):**
+- Copy this starter into your README and replace the placeholder text. See the [example submission](../GitHub-Setup/example-submission/) for a finished README.
+
+```markdown
+# Homework 1: Prompt Engineering
+
+**GitHub username:** your-username  
+**Course:** your course name  
+**Date:** today's date
+
+## What I did
+
+Describe the purpose of this lab, the company you selected and the LLMs you used.
+
+## Files in this folder
+
+- `Prompt_Revisions.docx`: my prompts, the raw outputs and my comparisons
+- `swot_analysis.pdf`: my final SWOT analysis
+
+## Results
+
+Summarize which LLM and iteration produced the best result and why (from Step 5).
 ```
 
 **Google Doc (Prompt_Revisions.docx):**
+- In Google Docs, download your document as a Word file (.docx). Rename the download to exactly `Prompt_Revisions.docx`, without your name, before you upload it.
 - Structure it with the following headings:
   - LLM Selection: Brief justification of chosen LLMs.
   - SWOT Initial Prompt #1 - [LLM Name]: Raw output.
@@ -97,8 +123,13 @@ AI-ML-Prompt-Engineering-Lab/
 - Create a polished SWOT analysis based on your selected output. Use a clear format (e.g., table or sections with headings) and ensure it's professional and error-free.
 
 ### Step 7: Submission
-- Push all files to your GitHub repository.
-- Submit the repository URL by the due date.
+- Upload `Prompt_Revisions.docx` and `swot_analysis.pdf` to your `hw1-prompt-engineering` folder and commit them to `main`.
+- Go through the [submission checklist](../GitHub-Setup/README.md#submission-checklist).
+- Submit the link to your `hw1-prompt-engineering` folder by the due date. It should look like this:
+
+```text
+https://github.com/your-username/ai-ml-homework/tree/main/hw1-prompt-engineering
+```
 
 ## Grading
 
