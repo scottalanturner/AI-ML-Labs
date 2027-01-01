@@ -97,20 +97,28 @@ Some of these creators also sell courses or communities. The free material is en
 - [Prompt Engineering whitepaper (Google, on Kaggle)](https://www.kaggle.com/whitepaper-prompt-engineering) - Prompting techniques in depth (Lab 02)
 
 ## Case Studies
+### Klarna Customer Service
+- [Klarna is hiring customer service agents after AI couldn't cut it on calls](https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396) (Entrepreneur, May 2025)
+- Highlights: An AI assistant handled 75% of customer chats, then the company went back to hiring people
+- Discussion points:
+  - Cost savings vs. service quality
+  - Which tasks should stay with people
+
 ### Other Case Studies
 - [Reducing driver distraction in moving companies](https://www.businessinsider.com/texas-based-moving-company-uses-ai-to-boost-safety-efficiency-2025-2)
 - [Tax notice review](https://apnews.com/article/small-business-artificial-intelligence-productivity-f6fa7b2a1ce0a9f2e5b8b48670b3098a)
-- [AI in Small Business Marketing](https://www.marketingaiinstitute.com/blog/3-case-studies-of-smbs-using-ai-for-marketing)
 
 ### Netflix Recommendation System
+- [The Netflix Recommender System: Algorithms, Business Value, and Innovation](https://gwern.net/doc/reinforcement-learning/exploration/2015-gomezuribe.pdf) (Netflix authors, 2015)
 - Personalization through machine learning
 - Highlights: Collaborative filtering, content-based recommendations
 - Discussion points:
-  - Business impact ($1B value according to Netflix)
+  - Business impact (Netflix estimated savings of more than $1B per year)
   - Data privacy considerations
   - Filter bubbles and their effects
 
 ### Autonomous Vehicle Development
+- [Waymo 2026 year in review](https://waymo.com/blog/2026/12/2026-year-in-review/) - 15 US cities and more than 925,000 rides a week, by the company's own count
 - Progress and challenges in self-driving cars
 - Highlights: Computer vision, sensor fusion, reinforcement learning
 - Discussion points:
