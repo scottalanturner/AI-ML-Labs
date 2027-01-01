@@ -17,7 +17,6 @@ Some of these creators also sell courses or communities. The free material is en
 - [Andrew Ng](https://x.com/AndrewYNg)
 - [Hugging Face](https://x.com/huggingface)
 - [Grok](https://x.com/grok)
-- [Greg Isenberg](https://x.com/gregisenberg)
 - [Cohere Labs](https://x.com/Cohere_Labs)
 - [Decision Leader](https://x.com/decisionleader)
 - [Anthropic](https://x.com/AnthropicAI)
