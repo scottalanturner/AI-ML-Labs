@@ -41,7 +41,7 @@
 - ["Machine Learning: Living in the Age of AI" by WIRED](https://www.youtube.com/watch?v=ZJixNvx9BAc) - Industry applications and impact (50 minutes)
 
 - **["But what is a neural network?" by 3Blue1Brown](https://www.youtube.com/watch?v=aircAruvnKk)**  
-  - Visual explanation of neural networks  
+  - Visual explanation of neural networks (Lab 10)  
   - Duration: 19 minutes  
   - Why it's valuable: Excellent visualizations of core concepts
 
