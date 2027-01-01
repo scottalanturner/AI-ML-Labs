@@ -76,7 +76,7 @@
 
 ## Prompting Guides
 - [Claude Prompting Best Practices (Anthropic)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) - Reference for prompting current Claude models
-- [Prompt Engineering Guide (Google)](https://www.kaggle.com/whitepaper-prompt-engineering)
+- [Prompt Engineering whitepaper (Google, on Kaggle)](https://www.kaggle.com/whitepaper-prompt-engineering) - Prompting techniques in depth (Lab 02)
 
 ## Case Studies
 ### Other Case Studies
