@@ -110,10 +110,16 @@ GitHub has no "new folder" button. You make a folder by typing its name and a sl
 
 ## Step 4: Fill in your README
 
-1. Open the `hw0-hello-github` folder and click `README.md`.
-2. Click the **pencil** icon to edit the file.
+1. Open the `hw0-hello-github` folder. Your README shows below the list of files.
+2. Click the **pencil** icon at the upper right of the README to edit it.
+
+   ![The pencil icon circled at the upper right of the README](images/step4-pencil.png)
+
 3. Replace the placeholder text with your own answers. Keep the `#` signs, because they make the headings. Leave the Results section for Step 6.
 4. Click **Preview** to see how the page will look.
+
+   ![A filled-in README in the editor with the Preview tab circled](images/step4-edit.png)
+
 5. Click **Commit changes...** and commit directly to `main`.
 
 **You should see:** your answers on the page, with large headings and no `#` signs showing.
