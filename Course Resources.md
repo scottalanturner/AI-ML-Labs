@@ -14,6 +14,9 @@ Some of these creators also sell courses or communities. The free material is en
 - [Nick Saraev](https://www.youtube.com/@nicksaraev) - Claude Code and n8n courses for building automations (Lab 09)
 - [Nate Herk](https://www.youtube.com/@nateherk) - AI automation for non-programmers, including n8n (Lab 09)
 
+### Use AI at Work
+- [Ruben Hassid](https://ruben.substack.com/) - "How to AI" newsletter with prompting and Claude how-tos
+
 ### X
 - [OpenAI](https://x.com/OpenAI)
 - [Andrew Ng](https://x.com/AndrewYNg)
