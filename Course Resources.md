@@ -101,6 +101,7 @@
   - Filter bubbles and their effects
 
 ### Autonomous Vehicle Development
+- [Waymo 2026 year in review](https://waymo.com/blog/2026/12/2026-year-in-review/) - 15 US cities and more than 925,000 rides a week, by the company's own count
 - Progress and challenges in self-driving cars
 - Highlights: Computer vision, sensor fusion, reinforcement learning
 - Discussion points:
