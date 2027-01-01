@@ -129,17 +129,17 @@ Some of these creators also sell courses or communities. The free material is en
 ## Research and Reports
 
 ### Reports and Toolkits
-- [Planning red teaming for large language models (LLMs) and their applications - Microsoft](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/red-teaming)
-- [Responsible AI Toolkit by Microsoft](https://www.microsoft.com/en-us/ai/responsible-ai-resources)
-- ["AI Ethics Guidelines Global Inventory" by Algorithm Watch](https://algorithmwatch.org/en/ai-ethics-guidelines-global-inventory/)
-- ["State of AI Report 2024"](https://www.stateof.ai/) - Annual industry overview of current developments and trends in accessible format
+- [Planning red teaming for large language models (LLMs) and their applications - Microsoft](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/red-teaming)
+- [Responsible AI Toolkit by Microsoft](https://www.microsoft.com/en-us/ai/tools-practices)
+- [2026 AI Index Report (Stanford HAI)](https://hai.stanford.edu/ai-index/2026-ai-index-report) - Data on AI research, the economy, education, policy, and responsible AI
+- [State of AI Report 2026](https://www.stateof.ai/) - Annual industry overview of current developments and trends in accessible format
 
 ### Research Papers
-- [Understanding data from a responsible AI perspective](https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/1803.09010.pdf)
+- [Datasheets for Datasets](https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/1803.09010.pdf)
 - [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (June 2024)](https://arxiv.org/abs/2406.06608)
 - [A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications (February 2024)](https://arxiv.org/abs/2402.07927)
-- [The Impact of Input Length on the Reasoning Performance of Large Language Models](https://ar5iv.labs.arxiv.org/html/2402.14848v1)
-- [Language Models are Few-Shot Learners](https://arxiv.org/pdf/2005.14165)
+- [Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models](https://ar5iv.labs.arxiv.org/html/2402.14848v1)
+- [Language Models are Few-Shot Learners](https://arxiv.org/pdf/2005.14165) - The GPT-3 paper
 
 ## Careers and Real-World Experience
 - [Omdena - Work on projects that tackle Real-world problems
