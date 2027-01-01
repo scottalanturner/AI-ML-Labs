@@ -11,6 +11,7 @@
 Some of these creators also sell courses or communities. The free material is enough for this class.
 
 - [Greg Isenberg](https://www.youtube.com/@GregIsenberg) - Startup ideas and walkthroughs of AI tools (also [on X](https://x.com/gregisenberg))
+- [Nick Saraev](https://www.youtube.com/@nicksaraev) - Claude Code and n8n courses for building automations (Lab 09)
 
 ### X
 - [OpenAI](https://x.com/OpenAI)
