@@ -7,6 +7,11 @@
 - [3Blue1Brown](https://www.youtube.com/@3blue1brown) - Animated explanations of the math behind neural networks
 - [StatQuest](https://www.youtube.com/@statquest) - Statistics and machine learning in small, clear steps
 
+### Build a Business with AI
+Some of these creators also sell courses or communities. The free material is enough for this class.
+
+- [Greg Isenberg](https://www.youtube.com/@GregIsenberg) - Startup ideas and walkthroughs of AI tools (also [on X](https://x.com/gregisenberg))
+
 ### X
 - [OpenAI](https://x.com/OpenAI)
 - [Andrew Ng](https://x.com/AndrewYNg)
