@@ -47,6 +47,8 @@ You do this once. All of your homework goes in this one repository.
 
 **You should see:** a page titled `ai-ml-homework` with one file in it, `README.md`.
 
+![A new ai-ml-homework repository with one README.md file](images/step2-result.png)
+
 ## Step 3: Create your Homework 0 folder
 
 GitHub has no "new folder" button. You make a folder by typing its name and a slash in front of a file name.
