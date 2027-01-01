@@ -2,7 +2,7 @@
 
 ## People to Follow
 
-### YouTube
+### Learn How It Works
 - [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) - Long lectures that build neural networks and language models from scratch
 - [3Blue1Brown](https://www.youtube.com/@3blue1brown) - Animated explanations of the math behind neural networks
 - [StatQuest](https://www.youtube.com/@statquest) - Statistics and machine learning in small, clear steps
