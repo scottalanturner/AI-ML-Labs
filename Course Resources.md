@@ -35,7 +35,7 @@
 
 ### Videos
 - ["The Essential Main Ideas of Neural Networks" by StatQuest](https://www.youtube.com/watch?v=CqOfi41LfDw) - Step-by-step introduction (Lab 10)
-- ["What is AI" (5 min)](https://www.youtube.com/watch?v=2ePf9rue1Ao)
+- ["What is Artificial Intelligence? In 5 minutes" by Dr. Raj Ramesh](https://www.youtube.com/watch?v=2ePf9rue1Ao) - 5 minutes
 - ["What are Generative AI models?" by IBM Technology](https://www.youtube.com/watch?v=hfIUstzHs9A) - 9 minutes - Concise introduction
 - ["Machine Learning: Crash Course Computer Science"](https://www.youtube.com/watch?v=z-EtmaFJieY) - 12 minutes
 - ["Machine Learning: Living in the Age of AI"](https://www.youtube.com/watch?v=ZJixNvx9BAc) - Industry applications and impact (50 minutes)
