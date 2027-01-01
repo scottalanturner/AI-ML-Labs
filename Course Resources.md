@@ -6,6 +6,7 @@
 - [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) - Long lectures that build neural networks and language models from scratch
 - [3Blue1Brown](https://www.youtube.com/@3blue1brown) - Animated explanations of the math behind neural networks
 - [StatQuest](https://www.youtube.com/@statquest) - Statistics and machine learning in small, clear steps
+- [Andrew Ng](https://x.com/AndrewYNg) - Founder of DeepLearning.AI, on learning and applying AI
 
 ### Build a Business with AI
 Some of these creators also sell courses or communities. The free material is enough for this class.
