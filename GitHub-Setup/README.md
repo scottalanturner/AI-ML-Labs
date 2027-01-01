@@ -54,6 +54,9 @@ You do this once. All of your homework goes in this one repository.
 GitHub has no "new folder" button. You make a folder by typing its name and a slash in front of a file name.
 
 1. On your repository page, click **Add file**, then **Create new file**.
+
+   ![The Add file menu with Create new file circled](images/step3-add-file.png)
+
 2. In the file name box, type exactly:
 
    ```text
@@ -93,10 +96,17 @@ GitHub has no "new folder" button. You make a folder by typing its name and a sl
    Write one or two sentences.
    ```
 
-4. Click **Commit changes...**.
-5. Choose the option to commit directly to the `main` branch, then click **Commit changes**.
+4. Your page should look like this. Check the folder name, then click **Commit changes...**.
+
+   ![The new file page with the folder name hw0-hello-github and the Commit changes button circled](images/step3-new-file.png)
+
+5. Choose **Commit directly to the `main` branch**, then click **Commit changes**.
+
+   ![The commit window with Commit directly to the main branch selected](images/step3-commit.png)
 
 **You should see:** a folder named `hw0-hello-github` with `README.md` inside it.
+
+![The hw0-hello-github folder with README.md inside it](images/step3-result.png)
 
 ## Step 4: Fill in your README
 
