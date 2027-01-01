@@ -47,16 +47,14 @@ Some of these creators also sell courses or communities. The free material is en
 ## Learn the Concepts
 
 ### Videos
-- ["The essential main ideas of neural networks"](https://www.youtube.com/watch?v=CqOfi41LfDw)
-- ["But what is a neural network?"](https://www.youtube.com/watch?v=aircAruvnKk)
-
-- ["What is AI" (5 min)](https://www.youtube.com/watch?v=2ePf9rue1Ao)
+- ["The Essential Main Ideas of Neural Networks" by StatQuest](https://www.youtube.com/watch?v=CqOfi41LfDw) - Step-by-step introduction (Lab 10)
+- ["What is Artificial Intelligence? In 5 minutes" by Dr. Raj Ramesh](https://www.youtube.com/watch?v=2ePf9rue1Ao) - 5 minutes
 - ["What are Generative AI models?" by IBM Technology](https://www.youtube.com/watch?v=hfIUstzHs9A) - 9 minutes - Concise introduction
-- ["Machine Learning: Crash Course Computer Science"](https://www.youtube.com/watch?v=z-EtmaFJieY) - 12 minutes
-- ["Machine Learning: Living in the Age of AI"](https://www.youtube.com/watch?v=ZJixNvx9BAc) - Industry applications and impact (50 minutes)
+- ["Machine Learning & Artificial Intelligence: Crash Course Computer Science #34"](https://www.youtube.com/watch?v=z-EtmaFJieY) - 12 minutes (Lab 04)
+- ["Machine Learning: Living in the Age of AI" by WIRED](https://www.youtube.com/watch?v=ZJixNvx9BAc) - Industry applications and impact (50 minutes)
 
-- **["But what is a neural network?" by 3Blue1Brown"](https://www.youtube.com/watch?v=aircAruvnKk)**  
-  - Visual explanation of neural networks  
+- **["But what is a neural network?" by 3Blue1Brown](https://www.youtube.com/watch?v=aircAruvnKk)**  
+  - Visual explanation of neural networks (Lab 10)  
   - Duration: 19 minutes  
   - Why it's valuable: Excellent visualizations of core concepts
 
@@ -66,25 +64,32 @@ Some of these creators also sell courses or communities. The free material is en
   - Why it's valuable: Makes complex image generation concepts accessible
 
 - **["The spelled-out intro to neural networks and backpropagation: building micrograd" by Andrej Karpathy](https://www.youtube.com/watch?v=VMj-3S1tku0)**  
-  - Neural networks explained clearly  
+  - Builds a small neural network library from scratch (Lab 10)  
   - Duration: 2 hours 25 minutes  
   - Why it's valuable: Foundational concepts by a leading AI researcher
 
 - **["Natural Language Processing In 5 Minutes" by Simplilearn](https://www.youtube.com/watch?v=CMrHM8a3hqw)**
-  - Overview of NLP, explaining what it is and how it’s used in everyday tools like voice assistants and search engines
+  - Overview of NLP, explaining what it is and how it’s used in everyday tools like voice assistants and search engines (Lab 11)
 
-- **["MLOps Zoomcamp"](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK)
+- **["MLOps Zoomcamp"](https://www.youtube.com/playlist?list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK)**
+  - Full playlist on running machine learning in production (Lab 08)
+
+### Courses
+- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) - Google's introduction to regression, neural networks, and large language models (Labs 04, 06, 10 and Logistic Regression)
 
 ### Interactive Tools
+- **[MLU-Explain](https://mlu-explain.github.io)**  
+  - Visual essays from Amazon on regression, decision trees, neural networks, and model evaluation (Labs 04, 06, 10 and Logistic Regression)
+
 - **[Hugging Face Spaces](https://huggingface.co/spaces)**  
   - Ready-to-use AI demos that require no coding
 
 - **[Neural Network Playground](https://playground.tensorflow.org/)**  
   - TensorFlow's interactive visualization  
-  - Purpose: Show how neural networks transform inputs through layers
+  - Purpose: Show how neural networks transform inputs through layers (Lab 10)
 
 - **["The Illustrated Transformer" by Jay Alammar](https://jalammar.github.io/illustrated-transformer/)**  
-  - Visual explanation of transformer architecture  
+  - Visual explanation of transformer architecture (Lab 11)  
   - Why it's valuable: Makes technical concepts accessible through visualizations
 
 ## Prompting Guides
