@@ -105,7 +105,7 @@
 
 ### Reports and Toolkits
 - [Planning red teaming for large language models (LLMs) and their applications - Microsoft](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/red-teaming)
-- [Responsible AI Toolkit by Microsoft](https://www.microsoft.com/en-us/ai/responsible-ai-resources)
+- [Responsible AI Toolkit by Microsoft](https://www.microsoft.com/en-us/ai/tools-practices)
 - ["AI Ethics Guidelines Global Inventory" by Algorithm Watch](https://algorithmwatch.org/en/ai-ethics-guidelines-global-inventory/)
 - ["State of AI Report 2024"](https://www.stateof.ai/) - Annual industry overview of current developments and trends in accessible format
 
