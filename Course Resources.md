@@ -20,6 +20,9 @@ Some of these creators also sell courses or communities. The free material is en
 - [Claire Vo](https://www.youtube.com/@howiaipodcast) - "How I AI" interviews with professionals about how they use AI
 - [Rowan Cheung](https://x.com/rowancheung) - Daily AI news from the founder of The Rundown
 
+### Think Critically about AI
+- [Ethan Mollick](https://www.oneusefulthing.org/) - Wharton professor writing about AI, work, and education
+
 ### X
 - [OpenAI](https://x.com/OpenAI)
 - [Andrew Ng](https://x.com/AndrewYNg)
