@@ -83,7 +83,6 @@
 ### Other Case Studies
 - [Reducing driver distraction in moving companies](https://www.businessinsider.com/texas-based-moving-company-uses-ai-to-boost-safety-efficiency-2025-2)
 - [Tax notice review](https://apnews.com/article/small-business-artificial-intelligence-productivity-f6fa7b2a1ce0a9f2e5b8b48670b3098a)
-- [AI in Small Business Marketing](https://www.marketingaiinstitute.com/blog/3-case-studies-of-smbs-using-ai-for-marketing)
 
 ### Netflix Recommendation System
 - Personalization through machine learning
