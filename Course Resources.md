@@ -3,7 +3,7 @@
 ## People to Follow
 
 ### YouTube
-- [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)
+- [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) - Long lectures that build neural networks and language models from scratch
 - [3Blue1Brown](https://www.youtube.com/@3blue1brown)
 - [StatQuest](https://www.youtube.com/@statquest)
 
