@@ -22,6 +22,7 @@ Some of these creators also sell courses or communities. The free material is en
 
 ### Think Critically about AI
 - [Ethan Mollick](https://www.oneusefulthing.org/) - Wharton professor writing about AI, work, and education
+- [Cassie Kozyrkov](https://decision.substack.com/) - Decision-making and the limits of AI (also [on X](https://x.com/decisionleader))
 
 ### X
 - [OpenAI](https://x.com/OpenAI)
