@@ -70,7 +70,7 @@
   - Purpose: Show how neural networks transform inputs through layers (Lab 10)
 
 - **["The Illustrated Transformer" by Jay Alammar](https://jalammar.github.io/illustrated-transformer/)**  
-  - Visual explanation of transformer architecture  
+  - Visual explanation of transformer architecture (Lab 11)  
   - Why it's valuable: Makes technical concepts accessible through visualizations
 
 ## Prompting Guides
