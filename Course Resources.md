@@ -142,6 +142,5 @@ Some of these creators also sell courses or communities. The free material is en
 - [Language Models are Few-Shot Learners](https://arxiv.org/pdf/2005.14165) - The GPT-3 paper
 
 ## Careers and Real-World Experience
-- [Omdena - Work on projects that tackle Real-world problems
-Through Artificial Intelligence.](https://www.omdena.com/projects)
-- [The many fallacies of 'AI won't take your job, but someone using AI will'](https://platforms.substack.com/p/the-many-fallacies-of-ai-wont-take)
+- [Omdena](https://www.omdena.com/projects) - Join team projects that apply AI to real-world problems
+- [The many fallacies of 'AI won't take your job, but someone using AI will'](https://platforms.substack.com/p/the-many-fallacies-of-ai-wont-take) - Sangeet Paul Choudary on why the popular slogan misleads
