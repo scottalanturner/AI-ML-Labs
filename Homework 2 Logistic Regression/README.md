@@ -65,9 +65,13 @@ Copy this starter into your README and replace the placeholder text. See the [ex
 **Course:** your course name  
 **Date:** today's date
 
+## About this homework
+
+Explain the purpose of this lab, what is in the dataset and what your model predicts. Write it for someone who is not in this class.
+
 ## What I did
 
-Describe the purpose of this lab and the dataset you used in one or two sentences.
+List the main steps in the notebook, from exploring the data to checking the model.
 
 ## Files in this folder
 
@@ -75,7 +79,9 @@ Describe the purpose of this lab and the dataset you used in one or two sentence
 
 ## Results
 
-My charts, model results and answers to the four written questions are in `notebook.ipynb`.
+Summarize what you found: how well the model did and which features mattered most. A reader should understand your results without opening the notebook.
+
+My charts and my answers to the four written questions are in `notebook.ipynb`.
 ```
 
 ### Step 3: Upload and submit
