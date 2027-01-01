@@ -33,10 +33,17 @@ GitHub changes its buttons from time to time. If your screen doesn't match a ste
 You do this once. All of your homework goes in this one repository.
 
 1. In the upper-right corner, click the **+** and choose **New repository**.
+
+   ![The plus menu with New repository as the second choice](images/step2-plus-menu.png)
+
 2. For **Repository name**, type exactly `ai-ml-homework`.
 3. Set the visibility to **Public**. If it is private, your instructor can't open your work.
-4. Turn on the option to add a **README**.
-5. Leave everything else alone and click **Create repository**.
+4. Turn **Add README** on.
+5. Leave everything else alone. Your page should match this one, with your own username as the owner:
+
+   ![The new repository form with the name ai-ml-homework, Public visibility and Add README turned on](images/step2-new-repository.png)
+
+6. Click **Create repository**.
 
 **You should see:** a page titled `ai-ml-homework` with one file in it, `README.md`.
 
