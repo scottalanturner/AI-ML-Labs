@@ -27,7 +27,7 @@
 - [The Batch](https://www.deeplearning.ai/the-batch) - Weekly AI news and analysis from DeepLearning.AI
 
 ### Podcasts
-- [TWIML AI Podcast](https://twimlai.com/)
+- [TWIML AI Podcast](https://twimlai.com/) - Interviews with AI researchers and engineers
 
 ## Learn the Concepts
 
