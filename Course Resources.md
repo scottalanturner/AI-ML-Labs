@@ -117,7 +117,7 @@ Some of these creators also sell courses or communities. The free material is en
 
 ### Other Case Studies
 - [Moving company uses AI for safety and efficiency (Business Insider, 2025)](https://www.businessinsider.com/texas-based-moving-company-uses-ai-to-boost-safety-efficiency-2025-2)
-- [Tax notice review](https://apnews.com/article/small-business-artificial-intelligence-productivity-f6fa7b2a1ce0a9f2e5b8b48670b3098a)
+- [Almost all small businesses are using a software tool that is enabled by AI (AP)](https://apnews.com/article/small-business-artificial-intelligence-productivity-f6fa7b2a1ce0a9f2e5b8b48670b3098a) - Example to look for: tax notice review
 
 ### Netflix Recommendation System
 - [The Netflix Recommender System: Algorithms, Business Value, and Innovation](https://gwern.net/doc/reinforcement-learning/exploration/2015-gomezuribe.pdf) (Netflix authors, 2015)
