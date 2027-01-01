@@ -92,6 +92,7 @@
 - [Tax notice review](https://apnews.com/article/small-business-artificial-intelligence-productivity-f6fa7b2a1ce0a9f2e5b8b48670b3098a)
 
 ### Netflix Recommendation System
+- [The Netflix Recommender System: Algorithms, Business Value, and Innovation](https://gwern.net/doc/reinforcement-learning/exploration/2015-gomezuribe.pdf) (Netflix authors, 2015)
 - Personalization through machine learning
 - Highlights: Collaborative filtering, content-based recommendations
 - Discussion points:
