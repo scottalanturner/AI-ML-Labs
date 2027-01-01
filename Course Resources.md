@@ -36,15 +36,13 @@ Some of these creators also sell courses or communities. The free material is en
 ## Newsletters and Podcasts
 
 ### Newsletters
-- [The Rundown](https://www.therundown.ai/)
-- [Neuron](https://theneuron.ai)
-- [Superhuman](https://www.superhuman.ai/)
-- [AI Deep Learning](https://deeplearning.ai)
+- [The Rundown](https://www.therundown.ai/) - Daily AI news with short how-to guides
+- [The Neuron](https://theneuron.ai) - Daily AI news, tutorials, and tool reviews
+- [Superhuman AI](https://www.superhuman.ai/) - Daily AI news, tools, and prompts
+- [The Batch](https://www.deeplearning.ai/the-batch) - Weekly AI news and analysis from DeepLearning.AI
 
 ### Podcasts
-- [Exploring Large Language Models with ChatGPT](https://twimlai.com/podcast/twimlai/exploring-large-language-models/)
-- [TWIML AI Podcast](https://twimlai.com/)
-- [Machine Learning in Healthcare](https://twimlai.com/podcast/twimlai/ml-innovation-healthcare-suchi-saria/)
+- [TWIML AI Podcast](https://twimlai.com/) - Interviews with AI researchers and engineers
 
 ## Learn the Concepts
 
