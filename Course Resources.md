@@ -2,21 +2,36 @@
 
 ## People to Follow
 
-### YouTube
-- [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy)
-- [3Blue1Brown](https://www.youtube.com/@3blue1brown)
-- [StatQuest](https://www.youtube.com/@statquest)
+### Learn How It Works
+- [Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) - Long lectures that build neural networks and language models from scratch
+- [3Blue1Brown](https://www.youtube.com/@3blue1brown) - Animated explanations of the math behind neural networks
+- [StatQuest](https://www.youtube.com/@statquest) - Statistics and machine learning in small, clear steps
+- [Andrew Ng](https://x.com/AndrewYNg) - Founder of DeepLearning.AI, on learning and applying AI
 
-### X
+### Build a Business with AI
+Some of these creators also sell courses or communities. The free material is enough for this class.
+
+- [Greg Isenberg](https://www.youtube.com/@GregIsenberg) - Startup ideas and walkthroughs of AI tools (also [on X](https://x.com/gregisenberg))
+- [Nick Saraev](https://www.youtube.com/@nicksaraev) - Claude Code and n8n courses for building automations (Lab 09)
+- [Nate Herk](https://www.youtube.com/@nateherk) - AI automation for non-programmers, including n8n (Lab 09)
+
+### Use AI at Work
+- [Ruben Hassid](https://ruben.substack.com/) - "How to AI" newsletter with prompting and Claude how-tos
+- [Allie K. Miller](https://www.aiwithallie.com/) - AI tactics for business, agents, and leadership
+- [Claire Vo](https://www.youtube.com/@howiaipodcast) - "How I AI" interviews with professionals about how they use AI
+- [Rowan Cheung](https://x.com/rowancheung) - Daily AI news from the founder of The Rundown
+
+### Think Critically about AI
+- [Ethan Mollick](https://www.oneusefulthing.org/) - Wharton professor writing about AI, work, and education
+- [Cassie Kozyrkov](https://decision.substack.com/) - Decision-making and the limits of AI (also [on X](https://x.com/decisionleader))
+- [AI Explained](https://www.youtube.com/@aiexplained-official) - Research-based analysis of new models
+
+### Companies and Labs on X
 - [OpenAI](https://x.com/OpenAI)
-- [Andrew Ng](https://x.com/AndrewYNg)
 - [Hugging Face](https://x.com/huggingface)
 - [Grok](https://x.com/grok)
-- [Greg Isenberg](https://x.com/gregisenberg)
 - [Cohere Labs](https://x.com/Cohere_Labs)
-- [Decision Leader](https://x.com/decisionleader)
 - [Anthropic](https://x.com/AnthropicAI)
-- [Rowan Cheung](http://x.com/rowancheung)
 
 ## Newsletters and Podcasts
 
