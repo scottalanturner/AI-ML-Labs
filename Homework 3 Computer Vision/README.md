@@ -29,7 +29,7 @@ Students will learn the fundamentals of supervised machine learning, specificall
 1.  A link to the `hw3-computer-vision` folder in your public `ai-ml-homework` repository, containing:
     * Their exported Teachable Machine model files (`model.json`, `weights.bin`, `metadata.json`).
     * A comprehensive `README.md` file that includes:
-        * A project title and brief description.
+        * A project title and a description that someone outside the class can understand.
         * A list of the classes their model can identify.
         * **Thoughtful answers to the Discussion & Reflection questions (listed below).**
         * (Optional but encouraged) Any other interesting observations, challenges faced, or a screenshot of their Teachable Machine interface.
