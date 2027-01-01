@@ -130,8 +130,15 @@ GitHub has no "new folder" button. You make a folder by typing its name and a sl
 2. On your computer, rename it to `screenshot.png`. Use lowercase letters and no spaces.
 3. On GitHub, open the `hw0-hello-github` folder. **Check that you are inside the folder before you continue.**
 4. Click **Add file**, then **Upload files**.
+
+   ![The hw0-hello-github folder with its name, Add file and Upload files circled](images/step5-add-file.png)
+
 5. Drag `screenshot.png` onto the page and wait for it to finish uploading.
-6. Choose to commit directly to `main`, then click the green button to commit.
+6. Choose **Commit directly to the `main` branch**, then click **Commit changes**.
+
+   ![The upload page with screenshot.png listed and Commit changes circled](images/step5-upload.png)
+
+7. GitHub takes you back to the main page of your repository. Open the `hw0-hello-github` folder again.
 
 **You should see:** two files in your folder, `README.md` and `screenshot.png`.
 
