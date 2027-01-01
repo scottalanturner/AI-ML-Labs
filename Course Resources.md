@@ -51,7 +51,7 @@
   - Why it's valuable: Makes complex image generation concepts accessible
 
 - **["The spelled-out intro to neural networks and backpropagation: building micrograd" by Andrej Karpathy](https://www.youtube.com/watch?v=VMj-3S1tku0)**  
-  - Neural networks explained clearly  
+  - Builds a small neural network library from scratch (Lab 10)  
   - Duration: 2 hours 25 minutes  
   - Why it's valuable: Foundational concepts by a leading AI researcher
 
