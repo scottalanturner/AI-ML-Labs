@@ -19,6 +19,23 @@ GitHub changes its buttons from time to time. If your screen doesn't match a ste
 | **README.md** | The page GitHub shows when someone opens a folder. This is where you write up your work. |
 | **Commit** | Saving a change to GitHub, with a short note about what you changed. |
 
+## What makes a README useful
+
+A README is the first thing people read, and often the only thing. Someone who has never heard of this class should be able to read yours and understand your work without opening another file. The name of the assignment or a single sentence is not enough.
+
+A useful README answers four questions:
+
+1. **What is this?** The purpose of the work, in plain words.
+2. **What did you do?** The steps you took and the tools you used.
+3. **What is in here?** Each file, and what it is for.
+4. **What did you find or make?** Your results, with numbers or pictures.
+
+| Not useful | Useful |
+| --- | --- |
+| "Homework 1" | "This homework compares how two AI chatbots write a SWOT analysis for the same company." |
+| "I tested a spam filter." | "I sent 10 emails to a test account. The filter sorted 8 of them correctly." |
+| "See the attached file." | "`results.csv` has one row per email and shows where each one landed." |
+
 ## Step 1: Create your account
 
 1. Go to [github.com](https://github.com) and sign up. If you already have an account, sign in and go to Step 2.
@@ -113,14 +130,14 @@ GitHub has no "new folder" button. You make a folder by typing its name and a sl
 
    ![The pencil icon circled at the upper right of the README](images/step4-pencil.png)
 
-3. Replace the placeholder text with your own answers. Keep the `#` signs, because they make the headings. Leave the Results section for Step 6.
+3. Replace the placeholder text with real information about your work. Check it against the four questions in [What makes a README useful](#what-makes-a-readme-useful). Keep the `#` signs, because they make the headings. Leave the Results section for Step 6.
 4. Click **Preview** to see how the page will look.
 
    ![A filled-in README in the editor with the Preview tab circled](images/step4-edit.png)
 
 5. Click **Commit changes...** and commit directly to `main`.
 
-**You should see:** your answers on the page, with large headings and no `#` signs showing.
+**You should see:** your writing on the page, with large headings and no `#` signs showing.
 
 ## Step 5: Upload a file
 
@@ -220,6 +237,7 @@ Check these every time, before you submit:
 
 - [ ] My work is in the correct folder, spelled exactly as the homework says.
 - [ ] The folder has a file named `README.md`, and every section is filled in.
+- [ ] Someone outside this class could read my README and understand what I did and what I found.
 - [ ] Every file the homework asks for is inside the folder.
 - [ ] My images show up on the page.
 - [ ] The folder link opens in a private window.
