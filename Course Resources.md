@@ -27,7 +27,6 @@ Some of these creators also sell courses or communities. The free material is en
 
 ### X
 - [OpenAI](https://x.com/OpenAI)
-- [Andrew Ng](https://x.com/AndrewYNg)
 - [Hugging Face](https://x.com/huggingface)
 - [Grok](https://x.com/grok)
 - [Cohere Labs](https://x.com/Cohere_Labs)
