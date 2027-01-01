@@ -27,7 +27,6 @@
 - [The Batch](https://www.deeplearning.ai/the-batch) - Weekly AI news and analysis from DeepLearning.AI
 
 ### Podcasts
-- [Exploring Large Language Models with ChatGPT](https://twimlai.com/podcast/twimlai/exploring-large-language-models/)
 - [TWIML AI Podcast](https://twimlai.com/)
 - [Machine Learning in Healthcare](https://twimlai.com/podcast/twimlai/ml-innovation-healthcare-suchi-saria/)
 
