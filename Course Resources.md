@@ -18,6 +18,7 @@ Some of these creators also sell courses or communities. The free material is en
 - [Ruben Hassid](https://ruben.substack.com/) - "How to AI" newsletter with prompting and Claude how-tos
 - [Allie K. Miller](https://www.aiwithallie.com/) - AI tactics for business, agents, and leadership
 - [Claire Vo](https://www.youtube.com/@howiaipodcast) - "How I AI" interviews with professionals about how they use AI
+- [Rowan Cheung](https://x.com/rowancheung) - Daily AI news from the founder of The Rundown
 
 ### X
 - [OpenAI](https://x.com/OpenAI)
