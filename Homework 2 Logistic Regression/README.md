@@ -1,4 +1,4 @@
-# Data Breach Logistic Regression Lab
+# Homework 2: Logistic Regression
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/scottalanturner/AI-ML-Labs/blob/main/Homework%202%20Logistic%20Regression/notebook.ipynb)
 
 ## Overview
@@ -42,7 +42,60 @@ The Jupyter notebook guides you through:
 
 ## Homework Submission
 
-Submission guidelines are listed at the bottom of the notebook.
+You will submit your completed notebook in a folder named `hw2-logistic-regression` in your `ai-ml-homework` repository. Don't create a new repository. If you don't have `ai-ml-homework` yet, complete [Day 1: Set Up GitHub](../GitHub-Setup/README.md) first.
+
+### Step 1: Finish your notebook
+
+1. When you first open the notebook in Colab, choose **File > Save a copy in Drive** and work in your copy. Otherwise you can lose your changes when you close the tab.
+2. Type your answers to the four written questions in the notebook. The questions are listed under "Homework Deliverables" at the bottom.
+3. Choose **Runtime > Run all** and wait for every cell to finish. Your charts and results should appear below the code.
+4. Choose **File > Download > Download .ipynb**.
+5. Rename the download to exactly `notebook.ipynb`.
+
+### Step 2: Create your homework folder
+
+Create the `hw2-logistic-regression` folder with a `README.md` inside it. Follow the steps in [For every homework after this](../GitHub-Setup/README.md#for-every-homework-after-this).
+
+Copy this starter into your README and replace the placeholder text. See the [example submission](../GitHub-Setup/example-submission/) for a finished README.
+
+```markdown
+# Homework 2: Logistic Regression
+
+**GitHub username:** your-username  
+**Course:** your course name  
+**Date:** today's date
+
+## What I did
+
+Describe the purpose of this lab and the dataset you used in one or two sentences.
+
+## Files in this folder
+
+- `notebook.ipynb`: my completed notebook, with all outputs and my written answers
+
+## Results
+
+My charts, model results and answers to the four written questions are in `notebook.ipynb`.
+```
+
+### Step 3: Upload and submit
+
+1. Upload `notebook.ipynb` to your `hw2-logistic-regression` folder and commit it to `main`. Your folder should look like this:
+
+   ```text
+   ai-ml-homework/
+   └── hw2-logistic-regression/
+       ├── README.md
+       └── notebook.ipynb
+   ```
+
+2. Click `notebook.ipynb` on GitHub and check that your charts and written answers are there.
+3. Go through the [submission checklist](../GitHub-Setup/README.md#submission-checklist).
+4. Submit the link to your `hw2-logistic-regression` folder by the due date. It should look like this:
+
+   ```text
+   https://github.com/your-username/ai-ml-homework/tree/main/hw2-logistic-regression
+   ```
 
 ## Learning Objectives
 
