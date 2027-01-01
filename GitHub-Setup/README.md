@@ -199,10 +199,12 @@ The `README.md` at the top of your repository is its front page. Right now it on
    - Open a folder to read its README, which explains the work, lists the files and shows the results.
    ```
 
-4. Click **Preview**. Click the Homework 0 link in your table after you commit, to make sure it opens your folder.
-5. Commit directly to `main`.
+4. Click **Preview** to check the page, then commit directly to `main`.
+5. Click the Homework 0 link in your table to make sure it opens your folder.
 
 **You should see:** a front page that explains your repository and links to Homework 0.
+
+![A finished front page that describes the repository and has a table linking to Homework 0](images/step7-front-page.png)
 
 ## Step 8: Test your link
 
@@ -219,7 +221,7 @@ The `README.md` at the top of your repository is its front page. Right now it on
 
 A finished folder looks like this. In a private window, the top of the page shows a **Sign in** button instead of a profile picture.
 
-![A finished Homework 0 folder with README.md, screenshot.png and the image showing under Results](images/step7-folder.png)
+![A finished Homework 0 folder with README.md, screenshot.png and a README that explains the work](images/step8-folder.png)
 
 ## Step 9: Submit it
 
