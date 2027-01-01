@@ -88,9 +88,13 @@ ai-ml-homework/
 **Course:** your course name  
 **Date:** today's date
 
+## About this homework
+
+Explain the purpose of this lab, the company you selected and why you chose it. Write it for someone who is not in this class.
+
 ## What I did
 
-Describe the purpose of this lab, the company you selected and the LLMs you used.
+Name the LLMs you used, then explain how you changed your prompt in each iteration.
 
 ## Files in this folder
 
@@ -99,7 +103,7 @@ Describe the purpose of this lab, the company you selected and the LLMs you used
 
 ## Results
 
-Summarize which LLM and iteration produced the best result and why (from Step 5).
+Summarize which LLM and iteration produced the best result and why (from Step 5). Include the most important points from your final SWOT analysis.
 ```
 
 **Google Doc (Prompt_Revisions.docx):**
