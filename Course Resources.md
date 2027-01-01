@@ -28,7 +28,6 @@
 
 ### Podcasts
 - [TWIML AI Podcast](https://twimlai.com/)
-- [Machine Learning in Healthcare](https://twimlai.com/podcast/twimlai/ml-innovation-healthcare-suchi-saria/)
 
 ## Learn the Concepts
 
