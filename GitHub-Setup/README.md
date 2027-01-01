@@ -1,0 +1,204 @@
+# Day 1: Set Up GitHub
+
+Today you will build your own homework repository on GitHub and turn in your first assignment, Homework 0. You will use the same repository and the same steps for every GitHub homework in this course.
+
+**Time:** about 45 minutes
+
+**You need:** a computer with a web browser and an email account. You do not need to install anything.
+
+**See a finished one first:** [example submission](example-submission/). Every homework you turn in should look like this, with its own folder and a filled-out README.
+
+GitHub changes its buttons from time to time. If your screen doesn't match a step, take a screenshot and ask an AI assistant where the button went, or ask your instructor.
+
+## Four words to know
+
+| Word | What it means |
+| --- | --- |
+| **Repository** (or "repo") | An online home for a project. Yours will hold all of your homework. |
+| **Folder** | Works like a folder on your computer. Each homework gets its own. |
+| **README.md** | The page GitHub shows when someone opens a folder. This is where you write up your work. |
+| **Commit** | Saving a change to GitHub, with a short note about what you changed. |
+
+## Step 1: Create your account
+
+1. Go to [github.com](https://github.com) and sign up. If you already have an account, sign in and go to Step 2.
+2. Pick a username you would be comfortable showing an employer. Your homework will be public, so you don't have to use your full name.
+3. Open the email GitHub sends you and verify your address.
+4. Save your password somewhere safe. You need this account all semester.
+
+**You should see:** your GitHub home page, with your profile picture in the upper-right corner.
+
+## Step 2: Create your repository
+
+You do this once. All of your homework goes in this one repository.
+
+1. In the upper-right corner, click the **+** and choose **New repository**.
+2. For **Repository name**, type exactly `ai-ml-homework`.
+3. Set the visibility to **Public**. If it is private, your instructor can't open your work.
+4. Turn on the option to add a **README**.
+5. Leave everything else alone and click **Create repository**.
+
+**You should see:** a page titled `ai-ml-homework` with one file in it, `README.md`.
+
+## Step 3: Create your Homework 0 folder
+
+GitHub has no "new folder" button. You make a folder by typing its name and a slash in front of a file name.
+
+1. On your repository page, click **Add file**, then **Create new file**.
+2. In the file name box, type exactly:
+
+   ```text
+   hw0-hello-github/README.md
+   ```
+
+   When you type the `/`, the first part turns into a folder.
+3. Copy this into the large box below the file name:
+
+   ```markdown
+   # Homework 0: Hello GitHub
+
+   **GitHub username:** your-username  
+   **Course:** your course name  
+   **Date:** today's date
+
+   ## What I did
+
+   Write one or two sentences about what you set up today.
+
+   ## Files in this folder
+
+   - `screenshot.png`: describe your screenshot
+
+   ## Results
+
+   Your screenshot will go here in Step 6.
+
+   ## Reflection
+
+   ### 1. What do you hope to learn in this course?
+
+   Write two or three sentences.
+
+   ### 2. Which step today was the most confusing?
+
+   Write one or two sentences.
+   ```
+
+4. Click **Commit changes...**.
+5. Choose the option to commit directly to the `main` branch, then click **Commit changes**.
+
+**You should see:** a folder named `hw0-hello-github` with `README.md` inside it.
+
+## Step 4: Fill in your README
+
+1. Open the `hw0-hello-github` folder and click `README.md`.
+2. Click the **pencil** icon to edit the file.
+3. Replace the placeholder text with your own answers. Keep the `#` signs, because they make the headings. Leave the Results section for Step 6.
+4. Click **Preview** to see how the page will look.
+5. Click **Commit changes...** and commit directly to `main`.
+
+**You should see:** your answers on the page, with large headings and no `#` signs showing.
+
+## Step 5: Upload a file
+
+1. Take a screenshot of your repository page.
+2. On your computer, rename it to `screenshot.png`. Use lowercase letters and no spaces.
+3. On GitHub, open the `hw0-hello-github` folder. **Check that you are inside the folder before you continue.**
+4. Click **Add file**, then **Upload files**.
+5. Drag `screenshot.png` onto the page and wait for it to finish uploading.
+6. Choose to commit directly to `main`, then click the green button to commit.
+
+**You should see:** two files in your folder, `README.md` and `screenshot.png`.
+
+## Step 6: Show the image in your README
+
+1. Open `README.md` in your folder and click the **pencil** icon.
+2. Under **Results**, replace the placeholder line with:
+
+   ```markdown
+   ![My repository page](screenshot.png)
+   ```
+
+   The name in parentheses must match your file name exactly, including capital letters.
+3. Commit directly to `main`.
+
+**You should see:** your screenshot on the page, not a broken image icon.
+
+## Step 7: Test your link
+
+1. Open your `hw0-hello-github` folder on GitHub.
+2. Copy the address from the browser's address bar. It should look like this:
+
+   ```text
+   https://github.com/your-username/ai-ml-homework/tree/main/hw0-hello-github
+   ```
+
+3. Open a private or incognito window and paste the address. This shows you what your instructor will see.
+
+**You should see:** your folder and your finished README, without signing in. If you see a 404 page, go to [If something goes wrong](#if-something-goes-wrong).
+
+## Step 8: Submit it
+
+Paste the folder link from Step 7 into the Homework 0 assignment in your course site and submit it.
+
+**You should see:** a confirmation from your course site that the link was submitted.
+
+## For every homework after this
+
+You already have a repository, so don't create another one. For each homework:
+
+1. In `ai-ml-homework`, click **Add file**, then **Create new file**.
+2. Type the folder name from the table below, then `/README.md`. Add the homework's headings and commit to `main`.
+3. Open the new folder and upload your files into it.
+4. Fill in the README, show your images and commit to `main`.
+5. Test the folder link in a private window, then submit that link.
+
+| Homework | Folder name |
+| --- | --- |
+| Homework 0: Hello GitHub | `hw0-hello-github` |
+| [Homework 1: Prompt Engineering](../Homework%201%20Prompt%20Engineering/) | `hw1-prompt-engineering` |
+| [Homework 2: Logistic Regression](../Homework%202%20Logistic%20Regression/) | `hw2-logistic-regression` |
+| [Homework 3: Computer Vision](../Homework%203%20Computer%20Vision/) | `hw3-computer-vision` |
+| [Homework 4: Voice Agents](../Homework%204%20Voice%20Agents/) | `hw4-voice-agents` |
+
+By the end of the course, your repository will look like this:
+
+```text
+ai-ml-homework/
+├── README.md
+├── hw0-hello-github/
+│   ├── README.md
+│   └── screenshot.png
+├── hw1-prompt-engineering/
+│   ├── README.md
+│   └── (your files)
+├── hw2-logistic-regression/
+├── hw3-computer-vision/
+└── hw4-voice-agents/
+```
+
+## Submission checklist
+
+Check these every time, before you submit:
+
+- [ ] My work is in the correct folder, spelled exactly as the homework says.
+- [ ] The folder has a file named `README.md`, and every section is filled in.
+- [ ] Every file the homework asks for is inside the folder.
+- [ ] My images show up on the page.
+- [ ] The folder link opens in a private window.
+- [ ] I submitted the link to the folder, not to my profile or the whole repository.
+
+## If something goes wrong
+
+| What you see | How to fix it |
+| --- | --- |
+| The link shows a 404 page in a private window | Your repository is probably private. Open the repository, click **Settings**, scroll to the **Danger Zone** and change the visibility to public. If it is already public, copy the link again from the folder page. |
+| My file is outside the folder | Open the folder first, then upload the file again. Then open the misplaced copy and delete it from its menu. |
+| My change disappeared | You may have saved it to a new branch. Use the branch menu above the file list to find it. Switch back to `main`, make the change again and choose to commit directly to `main`. |
+| My image is broken | Check that the image is in the same folder as the README and that the names match exactly, including capital letters and `.png` or `.jpg`. |
+| My README doesn't appear below the files | The file must be named `README.md`. A Word document or a file named `README.md.docx` won't work. |
+| My headings show `#` signs | Put a space after the `#`, as in `## Results`, and leave a blank line above it. |
+| My file won't upload | Files uploaded in the browser can be up to 25 MB each. Ask your instructor if yours is larger. |
+| I uploaded a zip file | Unzip it on your computer, then upload the files inside it. GitHub won't unzip it for you. |
+
+Still stuck? Email your instructor the link to your repository and a screenshot of what you see.
