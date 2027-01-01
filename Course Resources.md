@@ -1,5 +1,7 @@
 # AI Resources Collection
 
+_Links last checked: January 1, 2027. Lab numbers show where each resource fits in the course._
+
 ## Start Here
 New to AI? Begin with these.
 
