@@ -6,14 +6,21 @@
 
 > This is a made-up example with made-up data. Copy the format, not the content.
 
+## About this homework
+
+Email services use machine learning to sort spam from normal mail. The goal of this homework was to test how well one spam filter does that job, and to find out what kinds of email fool it.
+
 ## What I did
 
-I wrote 10 short emails, 5 spam and 5 normal, and sent them to a test account. I recorded whether each one landed in the inbox or the spam folder.
+1. I wrote 10 short emails: 5 that looked like spam and 5 normal ones.
+2. I sent all 10 to a new test account.
+3. I recorded whether each one landed in the inbox or the spam folder.
+4. I compared where each email landed with where it should have gone.
 
 ## Files in this folder
 
-- `results.csv`: the 10 emails and where each one landed
-- `screenshot.png`: my spam folder after the test
+- `results.csv`: one row per email, with its subject, its actual type, where it landed and whether the filter was right
+- `screenshot.png`: my spam folder after the test, showing the 5 emails the filter caught
 
 ## Results
 
@@ -26,12 +33,9 @@ The filter sorted 8 of 10 emails correctly. It missed one spam email and flagged
 
 ![My spam folder after the test](screenshot.png)
 
-## Reflection
+The two mistakes:
 
-### 1. What surprised you?
+- **Spam that got through:** "Quick question about the invoice" had no links and read like a note from a coworker.
+- **Normal email that was blocked:** "Robotics club newsletter" had many links in it.
 
-The spam email it missed had no links and read like a note from a coworker. The normal email it flagged was a club newsletter with a lot of links in it. I expected the topic of an email to matter more than the links, but in my test the links seemed to matter more.
-
-### 2. What are the limits of your test?
-
-Ten emails is too few to judge a spam filter. I also wrote them all myself, so they sound alike. Real spam comes from many senders and is more varied than mine.
+In this test, links seemed to matter more than the topic of the email. Ten emails is a small sample and I wrote them all myself, so these results are a starting point, not proof.
