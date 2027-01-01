@@ -35,8 +35,6 @@
 
 ### Videos
 - ["The essential main ideas of neural networks"](https://www.youtube.com/watch?v=CqOfi41LfDw)
-- ["But what is a neural network?"](https://www.youtube.com/watch?v=aircAruvnKk)
-
 - ["What is AI" (5 min)](https://www.youtube.com/watch?v=2ePf9rue1Ao)
 - ["What are Generative AI models?" by IBM Technology](https://www.youtube.com/watch?v=hfIUstzHs9A) - 9 minutes - Concise introduction
 - ["Machine Learning: Crash Course Computer Science"](https://www.youtube.com/watch?v=z-EtmaFJieY) - 12 minutes
