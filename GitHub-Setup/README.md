@@ -62,7 +62,7 @@ You do this once. All of your homework goes in this one repository.
 
 6. Click **Create repository**.
 
-**You should see:** a page titled `ai-ml-homework` with one file in it, `README.md`.
+**You should see:** a page titled `ai-ml-homework` with one file in it, `README.md`. It has nothing in it yet but the name. You will write it in Step 7.
 
 ![A new ai-ml-homework repository with one README.md file](images/step2-result.png)
 
@@ -174,7 +174,37 @@ GitHub has no "new folder" button. You make a folder by typing its name and a sl
 
 **You should see:** your screenshot on the page, not a broken image icon.
 
-## Step 7: Test your link
+## Step 7: Write your repository's front page
+
+The `README.md` at the top of your repository is its front page. Right now it only says `ai-ml-homework`, which tells a visitor nothing. Employers may look here first, so make it useful.
+
+1. Click `ai-ml-homework` at the top of the page to go to the main page of your repository.
+2. Click the **pencil** icon on the README.
+3. Delete what is there, copy this in and replace the placeholder text:
+
+   ```markdown
+   # AI and Machine Learning Homework
+
+   This repository holds my homework for (course name) at (school), (semester). Explain in two or three sentences what the course covers and what kind of work a visitor will find here.
+
+   ## Homework
+
+   | Homework | What it is about | Tools used |
+   | --- | --- | --- |
+   | [Homework 0: Hello GitHub](hw0-hello-github/) | Say what you did and what you made | GitHub |
+
+   ## How this repository is organized
+
+   - Each homework has its own folder, named with its number and topic.
+   - Open a folder to read its README, which explains the work, lists the files and shows the results.
+   ```
+
+4. Click **Preview**. Click the Homework 0 link in your table after you commit, to make sure it opens your folder.
+5. Commit directly to `main`.
+
+**You should see:** a front page that explains your repository and links to Homework 0.
+
+## Step 8: Test your link
 
 1. Open your `hw0-hello-github` folder on GitHub.
 2. Copy the address from the browser's address bar. It should look like this:
@@ -191,9 +221,9 @@ A finished folder looks like this. In a private window, the top of the page show
 
 ![A finished Homework 0 folder with README.md, screenshot.png and the image showing under Results](images/step7-folder.png)
 
-## Step 8: Submit it
+## Step 9: Submit it
 
-Paste the folder link from Step 7 into the Homework 0 assignment in your course site and submit it.
+Paste the folder link from Step 8 into the Homework 0 assignment in your course site and submit it.
 
 **You should see:** a confirmation from your course site that the link was submitted.
 
@@ -205,7 +235,8 @@ You already have a repository, so don't create another one. For each homework:
 2. Type the folder name from the table below, then `/README.md`. Add the homework's headings and commit to `main`.
 3. Open the new folder and upload your files into it.
 4. Fill in the README, show your images and commit to `main`.
-5. Test the folder link in a private window, then submit that link.
+5. Add a row for the homework to the table on your repository's front page.
+6. Test the folder link in a private window, then submit that link.
 
 | Homework | Folder name |
 | --- | --- |
@@ -219,7 +250,7 @@ By the end of the course, your repository will look like this:
 
 ```text
 ai-ml-homework/
-├── README.md
+├── README.md                 (your front page)
 ├── hw0-hello-github/
 │   ├── README.md
 │   └── screenshot.png
@@ -240,6 +271,7 @@ Check these every time, before you submit:
 - [ ] Someone outside this class could read my README and understand what I did and what I found.
 - [ ] Every file the homework asks for is inside the folder.
 - [ ] My images show up on the page.
+- [ ] My repository's front page has a row for this homework, and its link works.
 - [ ] The folder link opens in a private window.
 - [ ] I submitted the link to the folder, not to my profile or the whole repository.
 
