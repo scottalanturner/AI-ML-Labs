@@ -1,7 +1,9 @@
-# Teachable Machine Lab: The "Desk Object Sorter" with GitHub README Reflection
+# Homework 3: Computer Vision
+
+**Teachable Machine Lab: The "Desk Object Sorter" with GitHub README Reflection**
 
 **Objective:**
-Students will learn the fundamentals of supervised machine learning, specifically image classification, by training a model to recognize common desk objects. You will understand training data, classes, model training, testing, and the impact of data quality. You will also explore bias in AI. **A key outcome will be exporting the trained model, managing it within a GitHub repository, and documenting your learning and reflections directly in the project's README file.**
+Students will learn the fundamentals of supervised machine learning, specifically image classification, by training a model to recognize common desk objects. You will understand training data, classes, model training, testing, and the impact of data quality. You will also explore bias in AI. **A key outcome will be exporting the trained model, managing it in your GitHub homework repository, and documenting your learning and reflections directly in the project's README file.**
 
 **Estimated Time:** 2 - 3 hours (including data gathering, training, testing, model export, GitHub submission with README reflection)
 
@@ -20,11 +22,11 @@ Students will learn the fundamentals of supervised machine learning, specificall
 * A computer with internet access and a webcam.
 * Access to the Teachable Machine website (g.co/teachablemachine).
 * A variety of 3-5 common, distinct objects from a student's desk.
-* A GitHub account.
+* Your `ai-ml-homework` repository on GitHub. If you don't have it yet, complete [Day 1: Set Up GitHub](../GitHub-Setup/README.md) first.
 * Optional: Smartphone camera for still photos.
 
 **Deliverables:**
-1.  A link to a public GitHub repository containing:
+1.  A link to the `hw3-computer-vision` folder in your public `ai-ml-homework` repository, containing:
     * Their exported Teachable Machine model files (`model.json`, `weights.bin`, `metadata.json`).
     * A comprehensive `README.md` file that includes:
         * A project title and brief description.
@@ -72,60 +74,98 @@ By the end of this lab, you'll not only have a working machine learning model bu
     * Retrain and test again.
 2.  **Export Your Model (15-25 mins):**
     * Once reasonably satisfied, click "Export Model."
-    * Under "Tensorflow.js" tab, click "**Download**" to get the model files (`model.json`, `weights.bin`, `metadata.json`). Save these in a dedicated project folder.
+    * Under "Tensorflow.js" tab, click "**Download**" to get the model files (`model.json`, `weights.bin`, `metadata.json`). The files download as one zip file.
+    * Unzip the download on your computer so you have the three separate files. GitHub won't unzip it for you.
 
 **Part 4: GitHub Submission & README Reflection (Approx. 45-75 minutes)**
 
-1.  **Prepare GitHub Repository & Upload Files (15-25 mins):**
-    * Go to GitHub. Create a new public repository (e.g., "desk-object-sorter-ai") or a new folder in an existing course repository.
-    * Upload the `model.json`, `weights.bin`, and `metadata.json` files to this repository/folder (via Git commands or GitHub web upload).
-2.  **Create/Update README.md with Integrated Reflection (30-50 mins):**
-    * In the same GitHub repository/folder, create or edit a `README.md` file.
-    * This file **must** include the following sections:
+1.  **Create Your Homework Folder & Upload Files (15-25 mins):**
+    * In your `ai-ml-homework` repository, create a folder named `hw3-computer-vision` with a `README.md` inside it. Follow the steps in [For every homework after this](../GitHub-Setup/README.md#for-every-homework-after-this). Don't create a new repository.
+    * Open the `hw3-computer-vision` folder and upload `model.json`, `weights.bin`, and `metadata.json` as three separate files. Don't upload the zip file.
+    * Your folder should look like this:
 
-        ```markdown
-        # [Your Project Title - e.g., AI Desk Object Sorter]
+      ```text
+      ai-ml-homework/
+      └── hw3-computer-vision/
+          ├── README.md
+          ├── model.json
+          ├── weights.bin
+          └── metadata.json
+      ```
 
-        ## Project Description
-        A brief (1-2 sentence) description of your project. For example: "This project uses Google's Teachable Machine to classify common objects found on my desk."
+2.  **Fill In Your README.md with Integrated Reflection (30-50 mins):**
+    * Copy the starter below into your `README.md` and replace the placeholder text. See the [example submission](../GitHub-Setup/example-submission/) for a finished README.
+    * Fill in every section that isn't marked optional. Give detailed answers to the Reflection questions, and write each answer below its question.
+3.  **Check & Submit:**
+    * Go through the [submission checklist](../GitHub-Setup/README.md#submission-checklist).
+    * Submit the link to your `hw3-computer-vision` folder by the due date. It should look like this:
 
-        ## Classes Identified
-        List the objects your model was trained to identify:
-        * Class 1 (e.g., Mug)
-        * Class 2 (e.g., Pen)
-        * Class 3 (e.g., Keys)
-        * [Add more as needed]
+      ```text
+      https://github.com/your-username/ai-ml-homework/tree/main/hw3-computer-vision
+      ```
 
-        ## Discussion & Reflection
-        *(Please answer the following questions thoughtfully)*
+**README starter:**
 
-        1.  **Model Performance & Iteration:**
-            * How accurate was your first trained model?
-            * What steps did you take to iterate and improve its performance? (e.g., added more images, diversified image types for a specific class).
-            * How did these changes affect the model's accuracy and confidence scores?
+```markdown
+# Homework 3: [Your Project Title - e.g., AI Desk Object Sorter]
 
-        2.  **Challenges & Observations:**
-            * Which objects were the easiest for your model to learn and distinguish? Why do you think that was?
-            * Which objects were the most challenging? What made them difficult (e.g., similar shapes, variable appearances)?
-            * What happened when you showed the model an object it wasn't trained on? How did the confidence scores behave, and why is this significant?
+**GitHub username:** your-username  
+**Course:** your course name  
+**Date:** today's date
 
-        3.  **Bias in AI:**
-            * If you only trained your "mug" class with images of *your specific mug* (and didn't vary color, shape, etc.), how well do you think it would recognize other students' significantly different mugs? How does this illustrate the concept of bias being introduced through training data?
-            * Imagine all your training images were taken in very bright, direct lighting. What might happen if you tried to use the model in a dimly lit room or with strong shadows? How does this relate to the robustness and potential biases of AI models?
+## What I did
 
-        4.  **Model Limitations & Usefulness:**
-            * What are some key limitations of the model you created?
-            * Why is it useful to be able to download your trained model files (like `model.json`, `weights.bin`) and share them (e.g., via GitHub)? What does this enable?
+A brief (1-2 sentence) description of your project. For example: "This project uses Google's Teachable Machine to classify common objects found on my desk."
 
-        5.  **Real-World Applications & Ethics:**
-            * Brainstorm 2-3 real-world applications where a similar image classification model could be useful.
-            * Briefly discuss one ethical consideration that developers should keep in mind when building and deploying image recognition AI in the real world (e.g., related to fairness, privacy, misuse).
+## Files in this folder
 
-        ## (Optional) Challenges Faced / Interesting Discoveries
-        * Add any other specific challenges you encountered or interesting things you discovered during this lab.
+- `model.json`, `weights.bin` and `metadata.json`: my exported Teachable Machine model
 
-        ## (Optional) Screenshot
-        * You can embed a screenshot of your Teachable Machine interface here if you like.
-        ```
-    * Students should fill in all sections, especially providing detailed answers to the Discussion & Reflection questions.
+## Results
 
+### Classes identified
+
+List the objects your model was trained to identify:
+
+* Class 1 (e.g., Mug)
+* Class 2 (e.g., Pen)
+* Class 3 (e.g., Keys)
+* [Add more as needed]
+
+## Reflection
+
+### 1. Model Performance & Iteration
+
+* How accurate was your first trained model?
+* What steps did you take to iterate and improve its performance? (e.g., added more images, diversified image types for a specific class).
+* How did these changes affect the model's accuracy and confidence scores?
+
+### 2. Challenges & Observations
+
+* Which objects were the easiest for your model to learn and distinguish? Why do you think that was?
+* Which objects were the most challenging? What made them difficult (e.g., similar shapes, variable appearances)?
+* What happened when you showed the model an object it wasn't trained on? How did the confidence scores behave, and why is this significant?
+
+### 3. Bias in AI
+
+* If you only trained your "mug" class with images of *your specific mug* (and didn't vary color, shape, etc.), how well do you think it would recognize other students' significantly different mugs? How does this illustrate the concept of bias being introduced through training data?
+* Imagine all your training images were taken in very bright, direct lighting. What might happen if you tried to use the model in a dimly lit room or with strong shadows? How does this relate to the robustness and potential biases of AI models?
+
+### 4. Model Limitations & Usefulness
+
+* What are some key limitations of the model you created?
+* Why is it useful to be able to download your trained model files (like `model.json`, `weights.bin`) and share them (e.g., via GitHub)? What does this enable?
+
+### 5. Real-World Applications & Ethics
+
+* Brainstorm 2-3 real-world applications where a similar image classification model could be useful.
+* Briefly discuss one ethical consideration that developers should keep in mind when building and deploying image recognition AI in the real world (e.g., related to fairness, privacy, misuse).
+
+## (Optional) Challenges Faced / Interesting Discoveries
+
+* Add any other specific challenges you encountered or interesting things you discovered during this lab.
+
+## (Optional) Screenshot
+
+* You can embed a screenshot of your Teachable Machine interface here if you like.
+```
